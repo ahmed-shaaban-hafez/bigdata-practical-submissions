@@ -1,0 +1,655 @@
+Student_ID,First_Name,Last_Name,Email,Gender,Age,Department,Attendance (%),Midterm_Score,Final_Score,Assignments_Avg,Quizzes_Avg,Participation_Score,Projects_Score,Total_Score,Grade,Study_Hours_per_Week,Extracurricular_Activities,Internet_Access_at_Home,Parent_Education_Level,Family_Income_Level,Stress_Level (1-10),Sleep_Hours_per_Night
+S1001,Maria,Brown,student1@university.com,Male,18,Business,97.71,57.27,74.0,74.23,98.23,88.0,98.23,81.917,B,27.1,No,No,High School,Low,4,4.3
+S1006,Ahmed,Jones,student6@university.com,Male,24,Business,67.01,90.85,93.74,89.0,54.17,15.5,87.51,82.8575,B,22.1,Yes,No,Bachelor's,High,2,4.0
+S1009,Sara,Smith,student9@university.com,Female,22,Business,89.45,95.69,86.97,60.65,94.8,63.1,83.09,82.75550000000001,B,9.4,Yes,No,None,High,8,7.1
+S1019,John,Johnson,student19@university.com,Male,20,CS,82.69,99.7,53.43,94.68,83.73,91.6,82.56,80.2355,B,23.3,No,Yes,Master's,Low,5,7.9
+S1023,Liam,Williams,student23@university.com,Female,23,CS,83.92,61.85,93.31,69.71,67.54,97.6,88.5,81.2455,B,5.2,Yes,Yes,Bachelor's,Low,4,8.6
+S1026,Emma,Johnson,student26@university.com,Male,18,Business,53.94,43.04,90.43,77.95,91.05,58.4,94.23,81.05000000000001,B,18.1,No,No,PhD,High,6,8.3
+S1041,Omar,Smith,student41@university.com,Male,23,CS,74.51,87.26,81.21,59.03,68.7,68.0,98.97,82.207,B,9.1,Yes,Yes,High School,High,8,4.6
+S1061,Omar,Davis,student61@university.com,Male,19,Business,61.13,79.05,98.5,61.19,88.91,43.4,90.46,83.86,B,27.8,Yes,Yes,Bachelor's,High,5,6.1
+S1063,Ali,Davis,student63@university.com,Male,22,CS,54.24,96.09,67.15,94.47,54.42,99.5,85.26,81.3665,B,29.8,Yes,Yes,High School,High,8,5.4
+S1067,Ali,Williams,student67@university.com,Male,18,Business,62.64,86.63,65.77,84.76,74.66,32.7,96.89,80.31899999999999,B,26.7,Yes,No,None,High,1,7.3
+S1089,Sara,Brown,student89@university.com,Female,23,Mathematics,58.72,44.26,85.27,91.26,93.85,50.6,93.03,81.4695,B,18.8,Yes,Yes,High School,High,4,8.2
+S1091,Maria,Williams,student91@university.com,Female,22,Business,62.71,45.13,96.79,87.32,76.59,85.7,99.64,85.901,B,19.4,Yes,No,Bachelor's,High,5,7.6
+S1101,Sara,Davis,student101@university.com,Female,23,Business,62.08,77.08,89.64,83.15,59.59,61.4,99.26,85.25150000000001,B,27.1,No,Yes,Bachelor's,Low,5,6.7
+S1103,Maria,Jones,student103@university.com,Female,22,CS,53.71,89.73,80.16,96.2,70.41,63.0,90.05,85.1355,B,15.3,No,No,None,Low,1,7.1
+S1116,Ali,Davis,student116@university.com,Male,20,Mathematics,56.41,96.49,94.01,64.1,63.01,34.7,96.58,84.601,B,10.6,No,No,High School,Low,5,8.2
+S1118,Liam,Brown,student118@university.com,Male,24,Engineering,63.95,92.93,90.41,59.97,85.43,56.3,79.71,80.8085,B,19.9,Yes,Yes,Bachelor's,Low,5,4.9
+S1119,Ahmed,Johnson,student119@university.com,Female,20,CS,58.06,73.82,89.71,91.37,92.77,29.4,77.95,81.338,B,7.0,Yes,No,None,High,10,4.7
+S1124,Ahmed,Brown,student124@university.com,Male,21,Business,76.56,98.94,89.9,61.75,82.41,58.3,98.49,87.2815,B,15.3,Yes,No,None,High,4,6.0
+S1131,Ahmed,Johnson,student131@university.com,Female,21,Business,93.47,86.96,96.85,85.51,55.9,54.3,99.28,88.172,B,21.8,No,Yes,PhD,High,1,5.8
+S1148,Ali,Davis,student148@university.com,Female,20,CS,82.16,81.94,87.55,79.92,78.83,78.8,99.64,87.8815,B,21.8,Yes,No,High School,High,8,5.8
+S1161,Ali,Williams,student161@university.com,Male,23,Engineering,95.95,83.0,93.03,50.69,82.27,53.4,97.67,83.509,B,9.4,Yes,No,None,Medium,1,7.0
+S1175,Emma,Brown,student175@university.com,Male,23,CS,56.14,68.62,99.28,84.7,53.37,48.9,84.88,81.064,B,14.9,Yes,No,Master's,High,9,6.4
+S1182,Emma,Smith,student182@university.com,Female,20,Engineering,96.09,89.24,71.55,98.27,65.23,61.4,87.25,81.782,B,18.7,Yes,No,High School,Medium,6,5.9
+S1195,Sara,Smith,student195@university.com,Male,18,Business,72.34,99.68,82.71,80.69,66.6,17.3,91.92,82.834,B,23.9,Yes,Yes,High School,Low,6,4.2
+S1199,John,Smith,student199@university.com,Male,20,CS,57.16,42.8,93.41,89.94,83.86,67.2,96.82,84.0555,B,25.7,No,No,None,Low,8,8.0
+S1221,John,Johnson,student221@university.com,Male,18,Mathematics,95.88,99.12,85.55,78.58,71.22,14.1,93.29,83.8565,B,14.3,Yes,No,Bachelor's,Medium,10,8.8
+S1225,Sara,Johnson,student225@university.com,Female,24,Engineering,94.93,70.03,94.45,94.84,66.8,28.3,85.11,81.971,B,15.6,Yes,No,High School,Low,2,6.1
+S1226,Ahmed,Smith,student226@university.com,Male,22,Business,99.88,98.25,93.15,80.0,81.22,8.7,96.55,87.547,B,26.5,No,No,Master's,Low,9,5.1
+S1240,Sara,Johnson,student240@university.com,Female,18,Mathematics,88.46,64.72,92.52,67.45,97.88,56.8,98.88,85.2475,B,19.3,Yes,No,Bachelor's,Medium,7,5.6
+S1255,John,Williams,student255@university.com,Female,21,Mathematics,60.01,40.04,90.66,95.31,93.88,99.9,78.67,80.9515,B,5.1,Yes,No,None,High,9,6.0
+S1270,Emma,Johnson,student270@university.com,Male,20,Engineering,93.1,90.99,49.27,85.09,85.81,94.7,95.99,80.8425,B,29.8,Yes,No,PhD,High,3,7.5
+S1275,Maria,Johnson,student275@university.com,Male,22,Mathematics,87.52,88.17,78.15,96.29,89.23,80.7,80.14,84.2065,B,19.0,Yes,No,PhD,High,3,5.7
+S1293,Sara,Brown,student293@university.com,Female,20,Mathematics,50.97,53.8,86.34,76.68,92.17,93.0,85.8,80.764,B,16.7,Yes,Yes,None,Low,10,7.9
+S1299,Liam,Williams,student299@university.com,Male,21,Mathematics,60.84,96.07,77.11,86.89,62.12,93.2,99.34,87.3955,B,13.9,No,Yes,PhD,Medium,5,8.7
+S1305,Ahmed,Smith,student305@university.com,Male,24,Business,54.98,40.12,97.75,71.37,93.77,29.1,99.34,81.795,B,19.2,No,Yes,Bachelor's,Medium,4,8.8
+S1306,Maria,Johnson,student306@university.com,Female,19,CS,70.95,95.89,97.44,86.34,56.97,21.7,91.26,85.8545,B,27.0,Yes,Yes,PhD,High,9,4.2
+S1314,John,Smith,student314@university.com,Male,18,CS,76.2,95.52,69.11,70.51,69.16,75.7,91.86,80.441,B,14.6,No,Yes,High School,High,7,6.9
+S1331,Ali,Williams,student331@university.com,Male,21,Engineering,92.36,99.7,96.86,59.1,97.68,88.69999999999999,69.71,83.15100000000001,B,17.4,Yes,Yes,PhD,Low,4,5.0
+S1344,John,Smith,student344@university.com,Female,24,Business,89.94,64.63,96.56,78.13,51.45,25.8,96.21,80.85199999999999,B,21.8,No,Yes,PhD,Medium,1,6.9
+S1346,John,Brown,student346@university.com,Female,24,Business,77.28,50.0,98.05,88.04,97.34,44.3,91.77,84.6985,B,19.0,No,No,Bachelor's,Low,8,6.6
+S1350,Maria,Davis,student350@university.com,Female,24,CS,57.3,65.75,77.81,80.67,95.81,59.2,92.14,81.5985,B,15.5,No,No,Master's,Low,2,7.2
+S1356,Sara,Johnson,student356@university.com,Male,22,Engineering,59.36,70.38,90.8,68.71,97.21,16.1,93.0,81.98949999999999,B,7.7,No,No,None,Low,10,8.5
+S1360,Maria,Johnson,student360@university.com,Female,21,Mathematics,59.35,95.43,98.77,57.11,66.07,87.89999999999999,82.29,83.26249999999999,B,20.4,Yes,No,Bachelor's,Medium,7,8.3
+S1363,Sara,Williams,student363@university.com,Female,24,Engineering,64.08,93.72,85.07,57.97,66.53,42.8,99.32,82.61,B,6.8,No,Yes,Master's,High,5,5.9
+S1365,Omar,Jones,student365@university.com,Female,20,Business,77.06,85.05,83.04,73.23,75.15,92.8,78.07,80.07799999999999,B,26.6,No,No,None,High,8,6.0
+S1373,Liam,Brown,student373@university.com,Female,22,Engineering,98.73,76.48,95.7,75.48,89.72,9.4,87.46,82.399,B,18.8,Yes,Yes,Bachelor's,High,8,7.1
+S1376,Maria,Brown,student376@university.com,Female,20,Mathematics,84.97,95.44,76.83,89.16,74.28,38.0,89.56,83.09349999999999,B,25.6,Yes,Yes,PhD,Low,5,5.6
+S1377,Ali,Smith,student377@university.com,Male,20,Engineering,86.76,49.67,77.28,91.35,79.67,87.4,95.94,81.592,B,17.7,Yes,No,PhD,Medium,4,5.6
+S1382,Maria,Smith,student382@university.com,Female,22,Mathematics,78.14,61.25,88.49,80.35,96.87,52.9,90.12,82.7305,B,19.5,Yes,No,Master's,Low,7,7.1
+S1386,John,Brown,student386@university.com,Female,18,Business,91.47,70.04,84.93,67.51,77.43,65.8,93.31,80.891,B,20.8,Yes,No,High School,High,3,7.5
+S1401,Maria,Davis,student401@university.com,Male,19,CS,86.46,75.75,78.07,96.93,70.87,2.2,99.5,82.4665,B,12.2,Yes,Yes,Master's,Low,2,7.9
+S1407,Liam,Johnson,student407@university.com,Male,19,Business,70.74,78.28,97.93,98.99,70.36,80.39999999999999,84.78,87.56299999999999,B,20.7,Yes,No,Master's,Medium,9,4.6
+S1414,John,Jones,student414@university.com,Male,18,Mathematics,84.34,94.73,86.51,69.4,55.01,9.3,94.96,80.701,B,7.7,Yes,No,PhD,Low,4,6.2
+S1416,Ahmed,Jones,student416@university.com,Female,24,Business,67.47,98.25,75.62,93.74,58.33,54.8,98.3,85.7665,B,8.4,No,No,Bachelor's,High,6,8.8
+S1436,Liam,Brown,student436@university.com,Male,20,Engineering,55.36,78.54,99.85,97.37,96.15,5.300000000000001,86.83,87.27799999999999,B,29.2,Yes,Yes,PhD,Low,1,6.1
+S1438,Omar,Jones,student438@university.com,Male,18,Business,85.63,73.23,86.73,85.07,79.54,97.7,79.83,82.21549999999999,B,14.1,No,Yes,Bachelor's,Low,7,7.4
+S1444,Maria,Johnson,student444@university.com,Male,24,CS,58.52,44.13,98.34,66.19,86.57,83.10000000000001,91.19,81.302,B,27.5,No,Yes,Master's,Low,6,8.1
+S1458,John,Johnson,student458@university.com,Male,18,CS,93.76,94.2,66.75,76.72,87.67,83.80000000000001,94.23,83.5515,B,6.7,No,No,High School,High,2,4.7
+S1463,Ali,Brown,student463@university.com,Male,24,Mathematics,98.48,74.42,81.8,83.42,99.83,92.8,72.8,80.589,B,22.3,Yes,Yes,High School,Low,1,6.7
+S1470,Ahmed,Johnson,student470@university.com,Female,23,Business,54.94,81.02,97.74,66.62,56.61,51.6,87.9,81.192,B,27.4,No,No,PhD,Low,8,7.8
+S1497,Maria,Jones,student497@university.com,Male,20,CS,99.32,99.52,96.45,73.75,88.98,23.5,74.43,82.505,B,14.5,Yes,Yes,Bachelor's,Low,9,7.5
+S1503,Liam,Johnson,student503@university.com,Male,18,Mathematics,50.44,69.68,81.05,87.45,71.88,68.1,96.47,83.366,B,25.1,No,No,Master's,Medium,2,6.1
+S1512,Omar,Jones,student512@university.com,Female,20,Business,96.95,71.54,85.85,75.88,68.91,38.9,95.75,81.1365,B,5.5,No,Yes,Bachelor's,Low,7,6.0
+S1514,Sara,Williams,student514@university.com,Female,20,Mathematics,75.49,94.88,97.1,73.97,69.42,67.9,80.83,84.1885,B,28.4,Yes,No,High School,Medium,7,5.8
+S1527,Sara,Williams,student527@university.com,Female,24,Engineering,92.78,64.43,97.71,95.38,91.17,71.0,71.0,82.366,B,10.0,Yes,Yes,None,Low,2,5.9
+S1530,Ali,Smith,student530@university.com,Male,19,CS,90.86,48.81,89.24,97.46,65.79,46.2,96.0,81.9395,B,14.3,Yes,No,High School,High,4,7.1
+S1542,John,Smith,student542@university.com,Female,18,Mathematics,97.44,41.93,99.26,90.03,75.5,56.1,83.84,80.11600000000001,B,9.3,No,Yes,PhD,Medium,7,8.0
+S1564,Maria,Johnson,student564@university.com,Female,24,Engineering,88.89,92.44,60.76,82.67,64.59,93.7,92.75,80.4255,B,27.4,Yes,No,PhD,Medium,5,4.6
+S1568,Omar,Brown,student568@university.com,Female,23,CS,60.86,88.15,77.15,90.7,89.94,70.1,97.05,87.72900000000001,B,17.5,Yes,No,PhD,Medium,10,8.3
+S1569,Omar,Johnson,student569@university.com,Male,20,Business,53.26,89.75,70.34,99.62,83.89,28.9,83.99,81.0215,B,10.1,No,No,None,Low,3,6.1
+S1595,Maria,Williams,student595@university.com,Female,18,Mathematics,53.99,99.77,79.6,75.38,73.26,38.2,97.41,84.6315,B,17.1,No,Yes,High School,Low,9,4.6
+S1601,Liam,Jones,student601@university.com,Female,23,Engineering,94.35,96.72,93.38,68.16,67.17,88.69999999999999,97.05,88.344,B,26.3,Yes,Yes,Bachelor's,High,9,6.1
+S1610,Ahmed,Brown,student610@university.com,Male,18,CS,65.33,81.3,76.71,85.28,72.04,87.8,87.77,82.0895,B,18.2,Yes,No,Master's,Low,2,5.3
+S1614,Emma,Smith,student614@university.com,Female,21,Mathematics,68.62,74.58,78.0,92.69,77.59,35.8,89.8,81.0795,B,12.9,No,No,PhD,High,9,6.5
+S1615,John,Johnson,student615@university.com,Male,19,Engineering,72.88,69.06,78.2,86.91,95.21,72.30000000000001,92.51,83.83449999999999,B,24.5,Yes,Yes,High School,High,2,5.7
+S1618,Omar,Jones,student618@university.com,Female,19,Engineering,57.16,88.08,86.22,53.74,70.62,76.7,92.4,81.44500000000001,B,24.6,Yes,No,PhD,High,5,8.4
+S1631,Maria,Jones,student631@university.com,Male,18,Business,71.41,90.64,98.71,97.18,80.28,57.9,55.8,80.5135,B,25.0,No,Yes,None,Medium,9,4.1
+S1632,Ahmed,Johnson,student632@university.com,Female,18,Engineering,99.16,84.22,83.04,61.62,87.28,43.4,99.41,83.357,B,24.0,Yes,Yes,None,Medium,2,6.8
+S1658,Maria,Smith,student658@university.com,Male,18,Engineering,64.91,94.1,67.98,96.77,94.38,60.1,84.64,83.46050000000001,B,8.2,No,Yes,Bachelor's,High,5,8.6
+S1663,Emma,Smith,student663@university.com,Female,24,CS,82.25,70.46,96.31,85.78,53.71,67.4,81.74,80.7765,B,8.4,Yes,Yes,Master's,Low,3,6.9
+S1664,Ali,Brown,student664@university.com,Male,21,Engineering,68.3,64.95,98.94,76.91,64.74,72.69999999999999,87.02,82.229,B,5.9,No,No,Master's,High,6,4.0
+S1666,Emma,Smith,student666@university.com,Female,23,CS,50.43,93.71,89.45,61.93,84.42,23.0,83.21,80.2635,B,22.7,Yes,No,Master's,Low,10,4.2
+S1675,Ahmed,Brown,student675@university.com,Female,21,CS,52.6,62.31,94.1,75.67,65.83,59.7,96.16,82.63799999999999,B,12.7,Yes,No,PhD,Low,5,6.6
+S1679,Sara,Williams,student679@university.com,Female,19,Engineering,89.46,82.77,89.14,98.95,63.82,93.7,82.1,85.24,B,11.0,No,Yes,High School,Low,4,7.8
+S1680,Liam,Davis,student680@university.com,Female,21,Mathematics,76.48,86.65,88.18,76.58,65.21,47.9,83.46,80.4835,B,15.0,Yes,No,None,Low,5,5.3
+S1683,Maria,Jones,student683@university.com,Female,23,Engineering,80.63,57.51,98.58,99.86,88.57,13.0,87.31,83.9505,B,12.7,No,Yes,PhD,Low,4,4.1
+S1698,Sara,Williams,student698@university.com,Male,22,Business,83.6,92.58,83.85,61.73,65.42,85.9,87.67,81.247,B,12.4,Yes,Yes,Master's,Medium,5,5.3
+S1715,Liam,Davis,student715@university.com,Male,23,Engineering,67.02,93.09,64.13,65.93,87.17,66.6,93.9,80.10249999999999,B,10.4,No,Yes,PhD,High,1,7.7
+S1741,Emma,Williams,student741@university.com,Male,22,Mathematics,67.02,56.92,82.04,66.92,94.72,98.4,95.17,82.029,B,12.4,Yes,No,Master's,Low,2,8.3
+S1742,Sara,Johnson,student742@university.com,Male,22,Mathematics,65.6,93.1,75.01,57.54,84.48,78.0,94.27,81.97749999999999,B,21.0,No,No,PhD,Low,2,8.7
+S1747,Omar,Johnson,student747@university.com,Male,22,Engineering,99.67,98.53,92.55,89.64,80.74,58.6,80.41,86.49,B,18.1,Yes,Yes,High School,Medium,3,6.6
+S1755,Emma,Williams,student755@university.com,Female,23,CS,60.64,92.0,63.95,86.01,83.7,95.2,84.3,81.109,B,16.1,Yes,Yes,High School,Medium,3,6.3
+S1763,Sara,Davis,student763@university.com,Male,24,CS,91.76,50.73,91.83,92.97,78.72,84.3,93.01,84.50250000000001,B,11.2,Yes,No,Master's,High,7,5.8
+S1766,Ahmed,Jones,student766@university.com,Female,21,Engineering,93.5,95.94,75.84,92.27,70.45,94.8,76.32,81.8725,B,26.8,No,No,PhD,High,4,7.3
+S1773,Maria,Smith,student773@university.com,Female,24,Mathematics,72.26,94.87,98.15,66.96,89.45,75.3,81.47,85.963,B,11.6,No,Yes,None,Medium,10,7.1
+S1778,Liam,Williams,student778@university.com,Male,24,CS,52.49,77.89,80.07,74.05,79.79,60.5,95.25,82.3875,B,16.6,Yes,Yes,PhD,High,3,4.3
+S1779,John,Smith,student779@university.com,Male,22,Mathematics,76.21,63.12,91.86,87.3,79.0,57.8,97.41,85.541,B,20.3,Yes,No,PhD,Low,2,6.6
+S1780,Ali,Davis,student780@university.com,Female,20,Business,51.64,61.46,97.39,74.25,96.18,47.400000000000006,97.45,85.92699999999999,B,27.6,Yes,No,PhD,High,9,8.4
+S1783,Maria,Williams,student783@university.com,Male,18,Business,68.08,93.36,88.2,92.43,94.56,78.2,56.03,80.0935,B,15.3,No,No,Master's,Low,6,8.0
+S1784,Sara,Davis,student784@university.com,Female,23,Mathematics,96.62,98.17,91.97,99.52,90.06,11.6,78.49,85.779,B,13.0,No,No,High School,Low,8,5.4
+S1794,Ali,Davis,student794@university.com,Female,22,Business,97.81,53.21,90.39,92.61,92.14,93.6,83.58,83.4385,B,23.8,Yes,No,High School,Medium,4,7.6
+S1796,Ahmed,Davis,student796@university.com,Female,20,Mathematics,89.28,93.71,88.38,78.97,56.45,81.8,79.82,81.678,B,18.9,No,Yes,Bachelor's,Low,8,8.4
+S1798,Ali,Brown,student798@university.com,Female,23,Business,93.85,64.81,88.72,92.8,86.6,91.4,73.9,81.22149999999999,B,10.4,Yes,No,None,Medium,8,5.9
+S1799,John,Jones,student799@university.com,Male,21,Engineering,60.43,61.69,95.37,86.6,70.81,71.39999999999999,97.66,86.035,B,13.6,Yes,Yes,High School,Low,4,7.2
+S1802,Ali,Smith,student802@university.com,Female,23,CS,69.99,76.42,52.68,99.01,81.69,92.2,94.15,80.5085,B,20.0,No,Yes,PhD,High,5,7.3
+S1805,Maria,Davis,student805@university.com,Male,23,Engineering,72.61,73.11,97.93,90.67,64.24,21.5,83.41,81.5715,B,17.1,Yes,No,Bachelor's,Medium,3,4.3
+S1806,Liam,Jones,student806@university.com,Female,23,Mathematics,76.18,87.43,67.73,83.3,95.8,85.19999999999999,83.28,81.366,B,8.9,Yes,Yes,Bachelor's,Low,5,8.4
+S1821,Maria,Smith,student821@university.com,Female,21,Engineering,67.68,51.74,87.72,67.59,99.48,45.0,94.21,80.2905,B,10.6,No,No,PhD,Low,2,6.1
+S1827,Sara,Johnson,student827@university.com,Male,24,Mathematics,56.32,40.64,86.22,79.9,99.59,64.3,92.56,80.578,B,25.0,No,Yes,PhD,Medium,8,7.0
+S1836,John,Johnson,student836@university.com,Male,22,Mathematics,86.07,61.08,75.18,83.92,87.34,68.7,98.07,82.135,B,24.3,No,No,PhD,High,9,8.7
+S1844,Ahmed,Davis,student844@university.com,Female,23,Business,88.57,44.96,98.99,56.11,97.97,93.2,91.08,81.689,B,6.3,Yes,No,Bachelor's,Low,3,7.5
+S1856,John,Davis,student856@university.com,Female,18,Business,74.1,83.13,70.24,99.64,95.32,25.2,93.05,83.68249999999999,B,12.4,No,No,PhD,Medium,4,5.8
+S1880,Ahmed,Williams,student880@university.com,Male,18,CS,88.4,99.9,93.69,92.84,56.82,30.6,76.04,82.3575,B,24.6,Yes,No,Bachelor's,High,8,8.2
+S1884,Liam,Davis,student884@university.com,Male,23,Business,75.7,81.36,71.18,82.1,96.31,95.9,93.25,84.715,B,28.6,No,No,None,Medium,10,4.5
+S1885,Ahmed,Smith,student885@university.com,Male,24,Mathematics,85.44,75.9,97.02,87.46,79.66,50.3,86.38,85.154,B,15.9,Yes,No,PhD,Low,10,7.9
+S1899,John,Smith,student899@university.com,Female,21,Mathematics,94.44,88.57,94.82,78.61,94.77,84.80000000000001,71.0,83.799,B,28.5,Yes,Yes,Bachelor's,High,3,8.1
+S1907,John,Johnson,student907@university.com,Female,22,Business,88.96,46.01,95.6,82.53,84.37,38.5,88.76,80.17099999999999,B,9.0,No,Yes,High School,Medium,10,5.1
+S1908,Omar,Williams,student908@university.com,Female,22,Engineering,59.54,94.67,63.07,88.64,99.64,92.8,93.87,86.029,B,14.4,No,Yes,PhD,Low,2,6.3
+S1911,Ahmed,Williams,student911@university.com,Female,20,CS,59.23,75.33,69.88,98.33,92.08,73.4,88.4,82.917,B,28.4,No,No,Master's,Low,4,4.8
+S1915,Emma,Smith,student915@university.com,Male,24,Business,81.94,53.63,92.36,80.73,85.36,19.6,98.37,82.271,B,8.7,Yes,No,None,Low,7,7.9
+S1919,Liam,Williams,student919@university.com,Female,20,CS,80.89,69.01,75.69,92.5,89.44,35.6,99.48,83.71700000000001,B,18.3,Yes,Yes,Bachelor's,Medium,9,4.4
+S1921,Omar,Williams,student921@university.com,Female,20,Business,66.71,97.09,90.64,65.66,60.8,68.0,80.88,80.81649999999999,B,13.0,No,Yes,Master's,High,10,8.2
+S1939,Sara,Jones,student939@university.com,Male,21,Mathematics,76.78,62.84,96.94,91.09,63.17,91.7,76.75,81.2515,B,19.2,Yes,No,Bachelor's,Medium,7,6.0
+S1945,Omar,Williams,student945@university.com,Male,24,Business,69.51,91.13,91.83,67.98,95.66,18.8,96.61,86.31299999999999,B,27.1,No,No,High School,Medium,4,8.3
+S1955,John,Williams,student955@university.com,Male,18,Business,93.63,97.21,84.27,76.4,71.56,96.9,94.85,87.565,B,29.2,No,No,Master's,Medium,6,4.2
+S1958,Sara,Jones,student958@university.com,Male,23,Business,85.84,76.99,90.92,78.14,75.25,70.1,95.65,85.7245,B,11.3,Yes,Yes,Bachelor's,High,7,8.5
+S1964,Omar,Williams,student964@university.com,Male,18,Mathematics,97.71,90.14,86.7,75.53,67.85,50.9,86.13,81.69449999999999,B,10.5,Yes,Yes,High School,Medium,3,8.4
+S1970,Liam,Smith,student970@university.com,Male,21,Engineering,59.64,83.1,81.05,63.03,92.16,26.3,92.32,80.40899999999999,B,19.1,No,Yes,High School,High,1,6.4
+S1973,John,Williams,student973@university.com,Male,20,Business,69.15,81.23,78.88,64.81,81.71,12.2,99.02,80.113,B,18.0,Yes,Yes,Bachelor's,Medium,6,6.5
+S1974,Maria,Smith,student974@university.com,Male,23,CS,60.18,55.31,88.61,94.86,90.23,78.60000000000001,87.36,83.839,B,6.1,No,No,High School,Medium,4,4.4
+S1977,Liam,Brown,student977@university.com,Female,21,Engineering,50.6,68.0,99.96,81.16,70.68,15.2,95.0,83.69200000000001,B,20.6,No,No,PhD,High,10,8.3
+S1978,Liam,Smith,student978@university.com,Male,18,Mathematics,77.05,60.2,91.06,70.09,86.7,91.5,84.15,80.7985,B,18.2,Yes,No,High School,Medium,10,7.8
+S1979,Emma,Davis,student979@university.com,Male,23,Business,78.68,77.15,85.11,91.9,91.43,13.3,88.06,82.861,B,23.0,Yes,Yes,Master's,High,1,4.1
+S1994,Maria,Johnson,student994@university.com,Male,22,CS,59.5,94.97,72.56,80.06,69.1,52.3,90.49,81.0665,B,6.2,Yes,Yes,Bachelor's,Medium,6,4.8
+S2000,Emma,Johnson,student1000@university.com,Female,22,Engineering,95.78,56.14,95.92,93.69,90.4,27.4,98.89,86.5315,B,9.2,No,No,PhD,Medium,2,4.2
+S2015,Emma,Davis,student1015@university.com,Male,21,Business,67.86,62.66,79.3,74.68,74.69,84.60000000000001,94.65,80.52,B,6.1,Yes,Yes,None,High,1,5.2
+S2019,Ahmed,Smith,student1019@university.com,Male,19,Engineering,71.37,67.2,85.39,80.81,76.86,96.9,91.16,83.428,B,7.4,No,Yes,PhD,Low,2,5.2
+S2020,Omar,Davis,student1020@university.com,Female,23,CS,55.67,93.38,81.45,92.68,78.44,79.6,66.53,80.0545,B,24.8,No,No,None,Medium,2,7.4
+S2024,Liam,Jones,student1024@university.com,Female,23,Engineering,55.28,98.26,78.51,90.89,95.44,36.5,69.98,80.363,B,22.3,Yes,No,Master's,High,6,8.4
+S2025,Emma,Smith,student1025@university.com,Male,21,Mathematics,99.57,78.14,97.83,60.69,72.54,34.7,87.57,80.542,B,24.4,Yes,Yes,Master's,Medium,3,6.8
+S2026,Sara,Johnson,student1026@university.com,Male,22,CS,62.21,97.81,75.23,96.45,76.42,59.5,72.93,80.44250000000001,B,25.3,No,Yes,Bachelor's,High,9,7.5
+S2043,Ali,Smith,student1043@university.com,Female,24,CS,99.08,46.02,81.18,85.52,81.52,70.5,96.51,80.65599999999999,B,13.6,Yes,No,None,High,2,4.2
+S2068,Ahmed,Smith,student1068@university.com,Female,24,Engineering,81.48,69.84,83.9,87.7,84.44,1.1,97.84,82.45700000000001,B,29.1,Yes,No,Bachelor's,Low,3,4.4
+S2074,Ali,Williams,student1074@university.com,Female,18,Engineering,70.32,91.74,80.19,83.41,95.56,85.60000000000001,75.09,82.68299999999999,B,8.7,Yes,Yes,Master's,High,6,6.6
+S2076,Emma,Smith,student1076@university.com,Male,22,CS,98.27,96.79,70.48,87.12,58.46,68.89999999999999,98.43,84.0265,B,20.9,No,Yes,Master's,Medium,5,6.4
+S2077,Ali,Davis,student1077@university.com,Male,18,Business,90.46,44.3,96.08,75.2,83.46,60.8,97.03,82.44,B,28.6,Yes,No,Bachelor's,High,3,7.9
+S2078,Emma,Smith,student1078@university.com,Male,22,Business,97.02,69.17,89.9,50.56,68.74,98.5,97.64,81.52550000000001,B,27.5,No,Yes,High School,Medium,8,8.3
+S2081,Ahmed,Jones,student1081@university.com,Male,23,CS,77.89,86.28,86.75,92.6,99.34,12.6,97.27,88.2645,B,26.3,Yes,Yes,Master's,High,1,8.5
+S2091,Omar,Johnson,student1091@university.com,Female,23,Business,72.16,58.99,91.23,84.09,69.44,87.5,83.44,80.6205,B,13.1,Yes,No,None,Low,7,4.8
+S2101,Sara,Williams,student1101@university.com,Female,24,Business,56.59,80.35,59.15,67.33,99.73,90.7,95.99,80.24449999999999,B,21.2,Yes,Yes,High School,High,4,7.5
+S2104,Emma,Johnson,student1104@university.com,Female,20,CS,81.51,95.92,99.55,85.02,94.58,99.4,95.45,95.09150000000001,A,14.4,Yes,Yes,High School,Low,8,5.4
+S2115,Omar,Williams,student1115@university.com,Female,21,CS,66.93,93.31,93.56,88.35,93.76,89.3,87.94,90.862,A,28.2,No,Yes,Master's,High,5,7.9
+S2126,Maria,Williams,student1126@university.com,Female,21,Mathematics,91.78,63.54,94.84,68.35,60.12,73.3,95.81,81.9135,B,22.4,Yes,Yes,Bachelor's,High,4,4.2
+S2137,Sara,Johnson,student1137@university.com,Male,19,Business,78.77,96.01,71.18,56.33,96.73,25.0,98.6,81.149,B,13.2,No,Yes,None,Medium,2,4.5
+S2146,Omar,Jones,student1146@university.com,Male,18,Engineering,59.71,82.3,82.86,85.28,69.22,22.200000000000003,90.87,81.145,B,6.3,No,No,PhD,Medium,3,7.6
+S2156,Sara,Davis,student1156@university.com,Male,23,Business,90.94,96.79,82.76,86.72,93.7,14.4,88.89,84.9735,B,14.4,Yes,Yes,None,Medium,9,6.0
+S2169,John,Davis,student1169@university.com,Female,23,Business,89.54,45.9,75.7,89.35,80.58,76.9,96.66,80.11349999999999,B,14.1,No,No,PhD,Medium,10,6.8
+S2194,Sara,Smith,student1194@university.com,Female,19,Engineering,86.8,92.29,84.42,78.56,74.49,36.2,95.75,84.7165,B,5.5,Yes,Yes,High School,Low,7,4.3
+S2207,Emma,Jones,student1207@university.com,Male,22,Engineering,75.13,85.25,85.36,97.59,93.3,95.8,76.86,85.94399999999999,B,7.6,No,No,PhD,Medium,6,8.6
+S2212,Sara,Davis,student1212@university.com,Female,22,Engineering,88.67,82.95,83.5,95.56,98.41,77.4,72.94,83.24449999999999,B,25.3,No,No,Bachelor's,High,7,6.6
+S2218,Ahmed,Williams,student1218@university.com,Female,20,Engineering,56.22,98.69,71.98,92.36,93.19,87.0,78.09,83.7485,B,19.2,No,No,Master's,Low,2,6.3
+S2219,John,Williams,student1219@university.com,Male,23,Engineering,67.25,89.38,98.25,91.33,84.51,66.7,66.28,83.339,B,7.4,No,No,PhD,Medium,8,4.4
+S2235,Maria,Johnson,student1235@university.com,Female,18,CS,69.42,70.13,83.29,81.45,89.05,75.19999999999999,93.31,84.2175,B,10.2,Yes,Yes,None,Low,10,4.5
+S2261,John,Smith,student1261@university.com,Male,20,Engineering,72.64,93.73,89.59,80.39,64.62,77.69999999999999,83.94,84.0445,B,19.2,No,Yes,High School,Low,6,8.4
+S2265,John,Johnson,student1265@university.com,Male,23,Engineering,92.74,96.93,95.22,63.03,73.11,98.5,76.02,82.841,B,14.1,Yes,Yes,Master's,Low,5,7.8
+S2267,Maria,Williams,student1267@university.com,Female,24,Business,79.0,85.56,52.9,88.85,88.39,56.1,99.58,80.9045,B,19.9,No,No,PhD,Medium,1,8.0
+S2275,Liam,Davis,student1275@university.com,Male,22,Engineering,62.55,50.34,97.11,62.87,95.23,48.7,92.66,81.015,B,5.1,No,No,PhD,High,8,6.2
+S2278,Ahmed,Johnson,student1278@university.com,Male,22,CS,78.13,60.8,76.25,98.22,80.61,12.6,99.72,81.5225,B,16.2,Yes,Yes,Master's,Medium,4,6.6
+S2286,Sara,Williams,student1286@university.com,Female,18,Business,53.38,64.87,94.29,71.77,79.51,90.7,88.68,83.1585,B,11.5,No,Yes,High School,High,5,4.9
+S2288,Maria,Davis,student1288@university.com,Male,23,Engineering,99.22,48.15,80.26,97.5,96.37,78.7,98.18,84.9385,B,29.1,No,Yes,High School,Low,3,5.0
+S2306,Liam,Smith,student1306@university.com,Male,23,Business,82.27,87.13,72.25,81.58,91.25,45.1,94.94,83.231,B,13.3,No,No,Bachelor's,Low,3,7.8
+S2316,Sara,Jones,student1316@university.com,Female,23,CS,76.73,52.11,97.58,73.24,91.04,50.2,91.26,82.1895,B,7.4,No,Yes,None,High,7,8.3
+S2325,Ali,Brown,student1325@university.com,Female,21,Mathematics,74.78,94.61,78.24,95.75,69.87,30.0,99.82,86.547,B,21.6,No,No,High School,High,10,4.9
+S2340,Omar,Williams,student1340@university.com,Male,21,CS,55.0,95.19,73.74,90.87,54.83,81.0,94.81,84.32,B,24.0,Yes,Yes,Bachelor's,Low,2,7.1
+S2348,Liam,Williams,student1348@university.com,Male,22,Mathematics,80.72,68.17,97.25,68.44,74.27,94.3,95.01,85.449,B,22.8,No,Yes,None,Medium,6,7.9
+S2352,Omar,Johnson,student1352@university.com,Male,20,Mathematics,52.16,49.91,99.14,78.06,53.27,85.8,88.72,80.21350000000001,B,22.1,No,No,Master's,High,10,4.9
+S2356,Maria,Davis,student1356@university.com,Female,24,CS,83.5,81.79,97.69,90.21,82.57,33.4,87.61,86.4325,B,25.9,No,Yes,Master's,Low,7,6.8
+S2359,Omar,Williams,student1359@university.com,Male,18,Engineering,55.96,87.77,85.28,71.95,88.66,66.5,89.37,84.28,B,23.0,No,No,None,Low,2,6.8
+S2364,Liam,Williams,student1364@university.com,Female,23,Mathematics,79.77,70.18,77.19,95.12,95.47,46.3,88.67,82.5555,B,10.9,No,No,High School,Low,9,4.3
+S2374,John,Williams,student1374@university.com,Female,22,CS,83.47,96.83,77.05,93.61,57.08,85.3,94.48,86.1455,B,26.5,Yes,Yes,PhD,Low,4,4.1
+S2384,Ali,Jones,student1384@university.com,Female,22,Business,79.15,79.12,94.93,74.13,92.55,90.3,65.83,80.239,B,5.8,No,Yes,Bachelor's,Low,7,5.7
+S2391,Emma,Brown,student1391@university.com,Female,22,Engineering,91.36,75.28,85.18,57.32,56.51,78.0,98.21,80.199,B,28.1,No,No,High School,Medium,10,7.1
+S2398,Maria,Jones,student1398@university.com,Female,19,Mathematics,75.68,97.78,96.09,87.46,82.37,41.5,61.86,80.67850000000001,B,10.1,Yes,Yes,Master's,High,1,7.7
+S2408,Omar,Johnson,student1408@university.com,Female,24,Mathematics,95.56,89.91,73.65,96.97,79.52,90.8,80.35,83.04149999999998,B,22.0,Yes,No,High School,Medium,8,7.6
+S2409,Sara,Jones,student1409@university.com,Female,22,Business,51.45,58.62,80.05,65.4,95.93,73.5,98.32,81.3795,B,23.0,No,No,None,High,8,7.0
+S2415,Maria,Davis,student1415@university.com,Male,18,Mathematics,90.97,59.3,92.65,74.81,86.74,81.8,80.31,80.13600000000001,B,13.7,Yes,No,PhD,High,9,6.4
+S2417,Omar,Brown,student1417@university.com,Male,19,Mathematics,99.08,50.43,77.02,97.54,93.63,95.6,89.08,82.3175,B,27.2,Yes,Yes,Master's,Medium,4,8.7
+S2419,Ali,Williams,student1419@university.com,Male,20,CS,70.91,81.28,91.59,70.94,82.64,5.1,99.6,84.12950000000001,B,9.2,No,Yes,Bachelor's,Medium,5,8.9
+S2422,John,Jones,student1422@university.com,Female,21,Mathematics,85.51,95.49,53.18,87.69,94.91,87.89999999999999,84.48,80.00200000000001,B,22.2,No,No,None,Low,2,4.8
+S2428,Emma,Johnson,student1428@university.com,Male,20,Business,97.72,54.0,90.64,91.95,85.79,22.3,95.52,82.9025,B,7.8,No,Yes,PhD,Medium,1,4.7
+S2431,Ahmed,Smith,student1431@university.com,Female,22,Engineering,84.03,51.41,95.8,89.7,92.64,32.1,85.95,81.7705,B,23.4,Yes,Yes,High School,High,8,8.2
+S2437,Ahmed,Williams,student1437@university.com,Female,23,CS,76.46,96.74,80.81,76.57,87.11,91.4,97.13,88.619,B,6.7,Yes,Yes,PhD,High,3,8.9
+S2441,Sara,Jones,student1441@university.com,Female,21,Mathematics,57.95,56.34,89.45,98.09,92.73,99.9,86.21,85.658,B,16.0,Yes,No,High School,Medium,6,5.3
+S2442,Maria,Brown,student1442@university.com,Female,20,Business,52.37,67.26,83.73,93.03,61.62,64.80000000000001,86.84,80.43,B,15.3,No,Yes,Master's,Low,3,7.9
+S2444,John,Smith,student1444@university.com,Female,19,Mathematics,79.1,67.38,97.4,91.09,81.03,23.9,93.67,85.5195,B,19.1,No,No,High School,High,1,7.2
+S2451,Ahmed,Williams,student1451@university.com,Female,24,Engineering,85.72,47.86,92.95,66.71,79.51,85.0,95.0,81.124,B,20.0,Yes,No,Bachelor's,Low,6,5.0
+S2457,Maria,Davis,student1457@university.com,Female,18,Engineering,58.79,80.17,67.92,89.84,60.95,58.7,97.82,80.85749999999999,B,29.9,Yes,Yes,None,Medium,6,5.7
+S2470,Ahmed,Davis,student1470@university.com,Female,21,Engineering,62.43,62.31,80.6,82.31,62.1,99.6,90.25,80.108,B,20.3,No,Yes,Bachelor's,Low,5,6.3
+S2474,Liam,Williams,student1474@university.com,Male,23,CS,60.11,87.83,88.4,94.81,79.31,45.2,87.71,86.0,B,26.8,Yes,Yes,Bachelor's,High,1,5.0
+S2475,Liam,Brown,student1475@university.com,Female,23,Business,77.15,97.18,87.85,88.66,82.09,12.7,81.97,83.2735,B,6.8,No,Yes,High School,High,1,6.7
+S2478,Emma,Jones,student1478@university.com,Female,23,Mathematics,71.7,69.25,74.77,95.21,61.52,94.4,94.11,82.4665,B,29.3,Yes,Yes,Master's,Low,1,6.6
+S2480,John,Johnson,student1480@university.com,Female,20,Mathematics,74.41,92.06,71.56,93.5,53.92,52.3,88.62,80.31700000000001,B,18.7,Yes,No,Master's,Medium,5,8.0
+S2482,Emma,Smith,student1482@university.com,Female,18,Mathematics,89.78,86.98,68.53,82.89,82.72,14.9,99.58,81.50399999999999,B,29.9,Yes,Yes,None,Medium,5,7.7
+S2497,Liam,Brown,student1497@university.com,Male,23,CS,96.94,91.74,96.73,78.64,74.32,74.3,97.83,90.2355,A,20.5,Yes,Yes,Bachelor's,High,8,8.1
+S2499,Omar,Davis,student1499@university.com,Male,20,Business,97.96,89.04,88.6,53.49,89.84,88.0,80.21,80.9765,B,5.9,Yes,Yes,None,High,9,8.6
+S2504,Omar,Williams,student1504@university.com,Female,18,Engineering,91.5,72.13,86.09,93.46,81.07,64.7,87.02,83.809,B,16.7,No,No,Bachelor's,Low,6,7.0
+S2506,Liam,Smith,student1506@university.com,Female,22,CS,59.34,84.28,87.74,86.04,78.04,37.400000000000006,91.62,84.643,B,22.3,Yes,No,Master's,Medium,1,4.3
+S2519,Ahmed,Jones,student1519@university.com,Male,20,Engineering,97.73,86.75,64.63,97.98,82.91,89.7,99.58,86.517,B,26.5,Yes,No,PhD,High,10,6.7
+S2526,Omar,Williams,student1526@university.com,Female,20,CS,51.66,90.02,86.67,74.41,94.17,61.6,87.69,85.136,B,29.6,No,Yes,None,Low,6,7.9
+S2531,Sara,Brown,student1531@university.com,Male,21,Business,96.18,76.93,95.68,80.46,82.91,11.6,79.08,80.1235,B,12.3,Yes,No,None,High,5,6.8
+S2533,Ahmed,Johnson,student1533@university.com,Male,18,Business,59.04,96.89,88.16,72.04,60.54,68.0,78.64,80.4255,B,18.0,No,No,Master's,Low,3,4.1
+S2542,Maria,Williams,student1542@university.com,Female,19,Mathematics,59.13,75.81,74.04,61.68,99.91,84.2,98.99,83.0315,B,27.1,Yes,Yes,Bachelor's,Low,1,5.5
+S2551,Ahmed,Brown,student1551@university.com,Female,19,Mathematics,74.3,56.42,97.81,99.02,53.72,61.4,96.56,85.1785,B,14.2,Yes,No,High School,Low,5,8.5
+S2562,Maria,Brown,student1562@university.com,Female,21,CS,84.81,93.63,82.0,65.43,60.03,88.69999999999999,90.59,81.974,B,15.8,No,No,Master's,Low,4,8.6
+S2565,John,Davis,student1565@university.com,Female,22,Engineering,99.89,90.08,64.48,91.38,80.6,94.6,93.15,84.074,B,8.4,Yes,Yes,PhD,Low,8,8.0
+S2578,Emma,Davis,student1578@university.com,Female,23,Engineering,61.42,79.29,93.98,61.02,75.21,61.4,86.55,81.0975,B,13.9,No,No,Bachelor's,Medium,4,8.9
+S2583,Liam,Johnson,student1583@university.com,Male,20,CS,96.56,52.92,92.24,99.94,83.27,51.4,90.87,84.14699999999999,B,27.5,No,No,None,High,7,8.8
+S2589,Liam,Smith,student1589@university.com,Female,22,Engineering,50.62,96.95,95.19,80.94,63.31,30.7,79.48,82.191,B,19.6,Yes,Yes,High School,Low,7,7.6
+S2595,Liam,Jones,student1595@university.com,Male,18,Mathematics,79.31,99.09,70.8,96.36,51.47,42.7,87.64,80.5915,B,18.3,No,Yes,Bachelor's,Medium,3,9.0
+S2609,John,Brown,student1609@university.com,Male,22,Engineering,84.96,61.47,96.35,72.17,92.86,78.89999999999999,99.18,87.1185,B,17.4,No,No,None,High,10,8.6
+S2615,John,Smith,student1615@university.com,Female,21,Mathematics,53.83,98.17,96.11,77.82,81.76,5.300000000000001,80.97,83.158,B,18.7,Yes,No,Master's,Low,2,4.2
+S2629,Emma,Davis,student1629@university.com,Male,21,Business,95.91,76.11,89.67,83.83,89.27,73.5,94.02,87.2165,B,26.3,Yes,No,Bachelor's,High,9,6.5
+S2630,Omar,Brown,student1630@university.com,Male,19,Engineering,69.07,95.8,72.61,74.09,92.52,67.9,99.7,86.19300000000001,B,17.3,No,Yes,High School,Low,8,8.0
+S2636,Ali,Davis,student1636@university.com,Female,23,Mathematics,94.36,99.0,67.98,85.66,75.13,29.700000000000003,90.57,80.86299999999999,B,16.3,Yes,Yes,None,Medium,4,6.6
+S2639,Sara,Davis,student1639@university.com,Male,18,Engineering,54.12,99.38,88.15,57.99,91.87,97.2,72.78,81.524,B,9.2,Yes,No,Master's,High,10,4.7
+S2642,Ahmed,Williams,student1642@university.com,Female,23,Mathematics,93.08,96.15,99.11,59.88,57.39,52.1,86.47,82.46700000000001,B,24.9,No,No,Bachelor's,High,5,5.5
+S2648,Ali,Davis,student1648@university.com,Female,20,CS,83.97,87.4,64.87,93.38,81.08,26.6,91.47,80.2135,B,22.7,No,No,High School,Medium,1,5.3
+S2653,Omar,Williams,student1653@university.com,Female,18,Mathematics,86.02,91.38,92.13,89.47,74.05,72.0,89.28,87.949,B,21.6,No,Yes,Master's,Low,5,5.3
+S2669,Maria,Brown,student1669@university.com,Female,23,Business,90.43,91.72,97.72,84.53,51.61,73.7,72.93,81.5925,B,5.5,Yes,Yes,Bachelor's,High,3,7.8
+S2674,Ali,Johnson,student1674@university.com,Male,21,CS,76.47,90.33,97.07,81.63,70.86,23.0,81.01,82.6005,B,22.9,No,No,High School,Medium,8,7.4
+S2675,Ahmed,Johnson,student1675@university.com,Male,22,Business,84.22,77.38,93.67,96.09,95.83,62.3,95.25,90.711,A,12.4,Yes,No,Bachelor's,High,6,8.3
+S2688,Ali,Johnson,student1688@university.com,Male,19,Engineering,94.15,76.47,89.04,88.23,72.58,97.0,95.8,87.813,B,14.4,No,Yes,Bachelor's,Medium,5,5.2
+S2689,Maria,Williams,student1689@university.com,Male,20,Business,65.37,70.08,63.25,96.77,80.06,90.0,90.87,80.607,B,9.5,Yes,No,PhD,Low,4,5.7
+S2693,Omar,Johnson,student1693@university.com,Female,23,CS,70.03,96.89,95.66,90.22,78.02,24.4,78.0,84.4035,B,5.8,No,Yes,PhD,Low,10,7.1
+S2697,Omar,Smith,student1697@university.com,Female,23,Business,84.32,88.5,96.65,60.87,80.77,37.9,98.58,86.114,B,15.4,No,No,Master's,High,9,8.0
+S2700,Ahmed,Jones,student1700@university.com,Female,24,Business,96.75,95.6,96.04,91.11,95.48,11.1,83.91,87.2925,B,28.2,Yes,Yes,Master's,High,7,9.0
+S2710,Ahmed,Davis,student1710@university.com,Female,21,Mathematics,72.27,76.55,85.41,95.54,71.27,40.4,80.8,80.55300000000001,B,5.9,No,No,High School,Medium,10,5.1
+S2721,John,Brown,student1721@university.com,Female,18,Business,67.04,80.6,53.98,99.94,98.92,49.1,99.23,82.692,B,14.7,No,No,None,Low,9,7.4
+S2727,Ali,Smith,student1727@university.com,Male,18,CS,61.9,98.13,80.95,90.82,85.96,90.7,89.6,88.591,B,18.9,Yes,No,High School,Low,7,6.1
+S2729,Emma,Brown,student1729@university.com,Female,22,CS,75.04,80.55,73.31,99.07,80.62,3.9,95.94,82.3095,B,6.0,No,No,Master's,Medium,10,7.7
+S2740,Liam,Jones,student1740@university.com,Male,19,Engineering,91.41,98.78,85.6,86.44,92.59,91.5,65.3,82.607,B,28.0,No,No,Master's,Low,6,6.1
+S2744,Emma,Williams,student1744@university.com,Male,21,CS,87.04,68.96,85.7,69.22,86.05,69.0,95.26,82.78500000000001,B,17.4,No,No,PhD,High,1,8.7
+S2751,Liam,Williams,student1751@university.com,Female,20,Mathematics,54.12,88.4,88.26,89.57,62.93,81.5,96.28,88.0125,B,17.6,Yes,No,Master's,Low,5,5.5
+S2753,Omar,Williams,student1753@university.com,Male,23,Engineering,77.33,76.38,91.57,75.08,96.47,92.5,76.66,82.88149999999999,B,25.2,Yes,Yes,High School,High,3,8.0
+S2759,John,Jones,student1759@university.com,Male,24,Engineering,86.13,69.02,81.57,91.47,87.64,96.2,89.46,84.878,B,6.9,Yes,No,Master's,Low,9,6.7
+S2761,Omar,Davis,student1761@university.com,Female,23,Business,90.75,59.08,96.08,78.02,93.53,79.80000000000001,86.32,83.824,B,12.7,No,No,PhD,High,10,8.2
+S2771,John,Williams,student1771@university.com,Male,19,Mathematics,90.49,97.65,71.76,67.05,96.61,94.6,94.07,85.257,B,27.7,No,No,PhD,High,2,4.6
+S2776,Sara,Johnson,student1776@university.com,Male,20,Business,98.03,65.98,79.02,98.25,60.54,94.7,97.09,84.3055,B,28.9,No,Yes,Master's,Low,8,5.9
+S2788,Ahmed,Williams,student1788@university.com,Male,24,Engineering,94.7,99.67,76.45,60.59,79.42,37.7,94.25,81.2535,B,26.4,No,Yes,Bachelor's,Low,2,6.9
+S2792,Omar,Johnson,student1792@university.com,Male,24,Engineering,52.85,58.75,97.49,77.14,77.33,92.8,91.47,84.57000000000001,B,8.0,No,Yes,Bachelor's,High,9,4.1
+S2793,Omar,Smith,student1793@university.com,Female,20,Business,68.72,94.66,75.38,97.33,95.94,49.1,76.97,82.78349999999999,B,8.9,No,No,Bachelor's,Low,2,6.6
+S2816,Sara,Brown,student1816@university.com,Male,19,Engineering,70.79,78.44,78.14,96.57,62.96,53.9,91.8,82.3175,B,22.6,No,Yes,PhD,Medium,5,7.7
+S2818,Sara,Brown,student1818@university.com,Male,20,Mathematics,52.43,97.88,79.29,93.87,60.19,32.5,80.98,80.523,B,7.2,Yes,No,Master's,Medium,2,4.1
+S2823,Maria,Brown,student1823@university.com,Male,24,Business,62.19,42.06,95.18,95.58,72.34,97.3,98.0,85.94,B,17.3,Yes,Yes,Bachelor's,High,3,5.0
+S2831,Ahmed,Davis,student1831@university.com,Male,21,CS,90.24,86.37,87.83,74.83,89.68,23.2,98.75,85.8905,B,29.6,No,No,None,High,2,6.4
+S2846,Liam,Smith,student1846@university.com,Female,22,CS,93.7,82.73,76.21,88.04,89.29,8.7,96.97,83.123,B,26.9,Yes,Yes,Master's,Low,4,4.5
+S2855,Sara,Smith,student1855@university.com,Female,24,Business,87.57,83.1,99.89,85.61,69.21,41.7,69.7,80.195,B,14.2,Yes,No,Master's,High,9,8.3
+S2857,Ali,Smith,student1857@university.com,Female,24,Business,69.91,53.48,89.27,97.02,59.69,45.0,95.63,81.8005,B,20.8,No,No,PhD,Low,10,4.5
+S2860,Emma,Williams,student1860@university.com,Female,23,Business,55.54,67.13,78.59,96.47,90.57,14.9,96.86,83.0475,B,28.7,No,Yes,PhD,High,6,5.2
+S2873,Emma,Davis,student1873@university.com,Male,24,Engineering,92.15,69.69,90.26,91.35,85.28,37.6,79.24,80.90100000000001,B,5.9,No,Yes,Bachelor's,Low,9,6.7
+S2904,Omar,Jones,student1904@university.com,Male,18,Business,94.19,96.95,87.42,93.68,89.49,85.7,62.67,82.4845,B,28.0,No,No,Bachelor's,High,2,7.2
+S2912,Sara,Jones,student1912@university.com,Male,19,Mathematics,78.27,98.28,88.77,94.04,57.71,83.0,95.1,89.4915,B,29.0,No,Yes,PhD,High,9,6.8
+S2919,Ali,Williams,student1919@university.com,Male,24,CS,64.42,47.15,78.52,80.43,81.33,84.7,98.48,80.679,B,17.6,No,Yes,PhD,Medium,2,8.4
+S2927,John,Williams,student1927@university.com,Female,21,Business,61.85,78.7,87.1,78.65,76.67,50.9,93.76,83.7175,B,10.2,No,Yes,Bachelor's,Medium,10,8.8
+S2931,Maria,Brown,student1931@university.com,Female,18,CS,62.6,88.67,92.52,60.36,95.21,85.19999999999999,84.48,84.6095,B,13.0,Yes,No,Bachelor's,High,2,8.9
+S2941,Liam,Smith,student1941@university.com,Female,22,Mathematics,90.88,90.92,82.16,95.62,76.58,91.6,84.79,86.196,B,12.7,No,No,Bachelor's,Medium,8,7.5
+S2950,Maria,Jones,student1950@university.com,Male,20,Engineering,95.55,90.88,87.46,62.32,59.27,66.0,97.23,83.241,B,23.7,Yes,Yes,None,Medium,4,4.4
+S2969,Ali,Davis,student1969@university.com,Male,21,Business,54.16,98.96,70.22,76.17,78.62,87.30000000000001,96.23,84.9205,B,15.0,No,Yes,Master's,High,9,6.5
+S2972,John,Davis,student1972@university.com,Female,24,Business,92.62,56.85,81.67,96.94,81.05,16.9,94.28,80.72,B,8.8,Yes,No,PhD,High,3,4.8
+S2975,Ali,Jones,student1975@university.com,Male,22,Engineering,74.8,77.6,85.31,82.22,99.08,44.5,96.78,86.4675,B,24.3,Yes,Yes,None,High,4,5.2
+S2978,John,Williams,student1978@university.com,Female,21,Business,70.45,64.42,88.15,88.36,76.96,93.3,76.76,80.3435,B,22.3,Yes,Yes,High School,Medium,4,8.3
+S2991,John,Davis,student1991@university.com,Female,20,Engineering,94.11,84.63,93.67,88.99,60.99,14.8,98.15,85.7445,B,25.4,No,Yes,Bachelor's,Low,7,8.7
+S2994,Ahmed,Johnson,student1994@university.com,Male,23,CS,68.08,88.28,58.7,97.54,99.08,50.4,84.94,80.458,B,18.6,Yes,No,None,Medium,5,7.2
+S3021,John,Williams,student2021@university.com,Female,22,Business,88.96,98.96,73.56,97.25,93.53,99.5,74.42,84.4755,B,6.0,No,Yes,Master's,Low,8,8.6
+S3024,Ahmed,Davis,student2024@university.com,Male,23,Engineering,54.78,64.2,98.39,92.19,60.24,21.3,86.99,81.24199999999999,B,15.2,Yes,Yes,High School,Low,3,6.7
+S3032,Omar,Davis,student2032@university.com,Female,20,Engineering,83.25,74.61,92.99,88.43,88.88,98.8,66.72,81.54749999999999,B,25.6,No,Yes,Master's,High,5,5.1
+S3033,Sara,Brown,student2033@university.com,Female,23,Business,63.34,94.68,80.45,99.19,85.76,22.3,83.3,83.874,B,13.1,Yes,Yes,High School,High,4,4.3
+S3036,Sara,Brown,student2036@university.com,Male,21,Engineering,55.35,62.62,88.99,97.78,70.38,59.1,94.42,84.6265,B,20.5,Yes,Yes,Master's,High,1,6.5
+S3043,John,Jones,student2043@university.com,Male,18,Mathematics,80.79,89.29,94.68,62.05,64.91,82.89999999999999,78.27,80.488,B,17.8,Yes,No,Master's,Low,5,8.8
+S3050,Sara,Williams,student2050@university.com,Female,22,Mathematics,98.98,90.56,92.85,73.06,95.76,58.0,86.07,86.0525,B,28.0,No,No,None,Low,3,7.7
+S3080,Ali,Brown,student2080@university.com,Female,21,Mathematics,71.75,72.3,70.56,96.68,92.56,50.2,95.01,83.256,B,5.0,No,No,High School,High,10,6.4
+S3082,Ahmed,Williams,student2082@university.com,Male,24,Mathematics,57.05,94.47,99.69,81.44,55.3,79.5,83.46,85.852,B,14.2,Yes,No,None,High,8,7.6
+S3090,Sara,Smith,student2090@university.com,Female,19,Mathematics,68.64,48.33,91.08,99.79,84.26,16.1,94.62,82.605,B,13.4,Yes,Yes,PhD,Medium,6,7.6
+S3094,Omar,Davis,student2094@university.com,Male,19,Engineering,53.24,68.07,85.35,84.15,68.85,47.1,90.27,80.49149999999999,B,23.0,Yes,No,Bachelor's,High,7,4.5
+S3108,Omar,Brown,student2108@university.com,Female,23,Business,72.62,99.42,95.73,97.89,90.48,99.2,85.93,93.316,A,11.8,Yes,Yes,High School,Medium,4,8.1
+S3114,Ahmed,Smith,student2114@university.com,Male,19,Business,97.07,85.63,82.42,63.57,87.2,54.900000000000006,90.86,81.708,B,8.1,No,No,None,High,9,5.3
+S3118,Ali,Jones,student2118@university.com,Male,20,Engineering,66.15,57.81,96.62,87.78,80.24,81.89999999999999,98.22,87.5785,B,9.7,Yes,Yes,High School,High,4,5.3
+S3124,Sara,Johnson,student2124@university.com,Male,19,Engineering,57.49,71.96,98.34,63.47,63.0,75.5,96.46,83.9125,B,28.6,No,No,Master's,Medium,4,7.7
+S3130,Ahmed,Smith,student2130@university.com,Female,19,Business,61.53,95.12,63.6,88.68,97.29,20.7,91.82,81.77999999999999,B,24.9,Yes,Yes,Bachelor's,Low,2,6.7
+S3134,John,Smith,student2134@university.com,Male,23,Engineering,51.2,92.93,94.87,80.37,97.42,76.5,69.87,84.24050000000001,B,24.2,Yes,No,High School,Low,3,5.8
+S3135,Ahmed,Smith,student2135@university.com,Female,19,CS,74.73,81.32,91.08,76.86,88.05,62.8,87.6,84.722,B,29.6,Yes,No,High School,Medium,7,5.3
+S3166,Liam,Smith,student2166@university.com,Female,22,CS,51.87,89.97,99.21,82.51,77.16,11.9,84.45,84.32050000000001,B,6.0,Yes,Yes,Bachelor's,Medium,7,6.3
+S3180,Maria,Davis,student2180@university.com,Male,18,CS,59.79,91.64,78.47,95.58,93.14,0.3,83.48,82.07350000000001,B,11.1,Yes,No,High School,Medium,8,8.6
+S3197,Liam,Brown,student2197@university.com,Female,18,Engineering,96.41,81.8,94.57,85.54,61.73,64.3,83.56,83.1995,B,18.8,No,No,Bachelor's,High,3,5.8
+S3218,Liam,Brown,student2218@university.com,Male,23,Mathematics,79.47,89.02,98.96,82.88,84.61,71.0,97.27,91.71699999999998,A,16.2,Yes,No,Master's,High,10,7.5
+S3220,Liam,Brown,student2220@university.com,Female,18,Business,62.97,84.12,84.06,89.62,78.62,20.8,95.52,84.634,B,10.1,Yes,No,PhD,Low,5,5.6
+S3226,Omar,Johnson,student2226@university.com,Male,19,Business,97.41,98.52,84.81,75.02,52.07,67.6,91.62,83.3065,B,8.2,Yes,No,PhD,Low,7,5.9
+S3233,John,Johnson,student2233@university.com,Female,20,Mathematics,74.22,96.68,70.89,82.47,77.95,56.1,82.78,80.029,B,14.3,Yes,Yes,None,Low,1,7.9
+S3236,John,Davis,student2236@university.com,Male,23,Business,77.78,91.28,90.11,93.74,68.71,30.6,88.18,85.13550000000001,B,18.1,No,Yes,Bachelor's,High,1,8.4
+S3238,Maria,Jones,student2238@university.com,Male,19,CS,78.69,96.76,64.97,84.37,57.64,88.10000000000001,96.06,82.399,B,27.0,Yes,No,High School,Medium,10,5.9
+S3246,Ali,Williams,student2246@university.com,Male,24,Mathematics,94.19,98.03,65.18,88.77,50.77,47.0,96.24,80.61399999999999,B,26.9,Yes,No,Bachelor's,Medium,1,5.5
+S3247,Omar,Davis,student2247@university.com,Male,23,CS,50.26,81.53,89.0,63.09,98.89,19.3,86.19,80.654,B,24.5,Yes,Yes,Master's,Low,5,7.9
+S3251,John,Brown,student2251@university.com,Male,20,Engineering,92.78,62.3,99.88,86.41,72.33,39.8,90.76,83.7275,B,16.4,Yes,Yes,None,Medium,9,8.5
+S3253,Sara,Brown,student2253@university.com,Female,22,Business,91.75,94.0,96.18,89.24,52.0,28.1,82.21,82.799,B,23.0,Yes,No,PhD,Medium,1,6.9
+S3260,Ahmed,Jones,student2260@university.com,Female,21,Business,76.27,94.78,97.56,63.15,88.09,7.7,99.17,87.02449999999999,B,11.5,Yes,No,None,Low,10,6.6
+S3264,Emma,Jones,student2264@university.com,Male,22,Business,87.21,80.15,99.32,70.7,73.57,26.5,91.41,83.5625,B,12.0,No,Yes,Master's,Medium,2,7.0
+S3268,Ahmed,Johnson,student2268@university.com,Female,22,CS,98.24,85.76,65.13,90.51,99.62,97.1,80.86,81.798,B,9.0,No,No,Master's,Low,7,6.3
+S3286,John,Johnson,student2286@university.com,Male,22,CS,52.23,78.47,64.5,92.15,72.77,64.7,95.11,80.76299999999999,B,13.3,No,Yes,None,Medium,5,8.8
+S3305,Ahmed,Jones,student2305@university.com,Female,24,Mathematics,93.78,81.39,93.44,95.12,77.3,6.9,83.26,82.8895,B,15.0,Yes,No,High School,Medium,8,4.1
+S3307,Maria,Johnson,student2307@university.com,Female,23,Engineering,60.51,90.64,92.57,95.59,78.26,36.2,96.99,89.81,B,13.0,No,No,Bachelor's,Low,8,4.3
+S3334,Ahmed,Smith,student2334@university.com,Female,20,Business,71.73,90.77,98.74,61.58,77.18,91.6,78.09,83.2625,B,15.6,Yes,Yes,Master's,Low,10,7.5
+S3337,Sara,Brown,student2337@university.com,Female,19,Engineering,56.39,68.22,79.19,98.08,82.13,90.0,80.04,81.4675,B,27.3,Yes,No,PhD,Medium,2,5.7
+S3341,John,Smith,student2341@university.com,Male,20,Mathematics,84.43,74.81,87.64,99.46,97.97,37.3,74.5,82.0625,B,27.5,Yes,Yes,None,High,5,4.7
+S3350,Liam,Johnson,student2350@university.com,Female,24,Engineering,93.8,54.6,98.64,77.34,70.92,57.9,88.7,81.048,B,24.5,Yes,Yes,High School,Low,2,4.2
+S3356,Emma,Smith,student2356@university.com,Male,22,CS,77.83,94.79,62.96,95.8,89.14,28.0,92.84,82.4945,B,7.1,Yes,Yes,Master's,Medium,7,8.0
+S3393,Omar,Johnson,student2393@university.com,Male,21,CS,67.05,88.14,66.91,90.26,82.0,57.400000000000006,93.45,82.5925,B,29.1,No,Yes,Bachelor's,High,1,6.6
+S3398,John,Jones,student2398@university.com,Female,21,CS,61.81,70.85,73.44,99.28,99.36,59.2,96.2,85.6355,B,7.0,Yes,No,High School,High,2,5.2
+S3408,Omar,Brown,student2408@university.com,Male,19,Engineering,95.38,66.42,88.97,60.68,65.32,50.6,99.35,80.1745,B,22.9,Yes,No,Bachelor's,Low,4,5.5
+S3413,Omar,Williams,student2413@university.com,Male,24,Business,82.04,76.92,75.98,95.35,92.77,65.19999999999999,95.61,86.0555,B,16.1,Yes,Yes,None,High,2,7.8
+S3426,Omar,Jones,student2426@university.com,Female,23,Mathematics,98.79,82.18,98.42,82.93,89.92,60.1,77.14,84.51050000000001,B,26.3,Yes,No,None,High,5,7.8
+S3451,Maria,Williams,student2451@university.com,Male,18,Mathematics,64.11,83.53,86.92,59.07,80.27,99.7,99.47,85.973,B,25.4,Yes,Yes,None,Low,2,7.9
+S3455,Ahmed,Smith,student2455@university.com,Male,24,Engineering,57.87,58.43,84.57,86.31,77.84,66.7,99.95,83.9575,B,18.1,No,Yes,Bachelor's,Medium,2,5.2
+S3462,Omar,Jones,student2462@university.com,Male,20,Mathematics,65.61,70.49,74.31,91.78,98.87,5.1,98.25,82.535,B,29.4,Yes,Yes,None,Medium,3,5.2
+S3464,Ahmed,Williams,student2464@university.com,Female,24,Engineering,83.55,58.06,90.33,80.36,88.86,62.9,83.53,80.4355,B,17.0,Yes,No,PhD,High,3,7.9
+S3468,Ali,Brown,student2468@university.com,Male,24,Engineering,96.6,68.39,93.72,80.14,78.22,47.0,86.88,81.9455,B,21.8,No,No,PhD,Low,3,9.0
+S3472,Omar,Jones,student2472@university.com,Male,20,Business,85.51,92.3,77.11,90.0,60.46,43.2,96.53,83.78750000000001,B,23.8,No,No,Master's,Low,10,4.7
+S3473,Maria,Davis,student2473@university.com,Female,19,Business,52.81,85.45,76.57,92.55,94.09,8.100000000000001,81.61,80.1395,B,9.8,No,Yes,PhD,Low,6,8.1
+S3474,Liam,Johnson,student2474@university.com,Female,18,CS,81.59,83.36,95.28,63.33,52.96,77.4,86.33,80.8885,B,15.0,No,Yes,High School,Medium,1,6.8
+S3478,Emma,Williams,student2478@university.com,Female,24,Engineering,61.31,91.79,85.05,99.36,78.01,61.2,96.65,89.79100000000001,B,18.3,Yes,Yes,None,Medium,3,7.5
+S3479,Ali,Smith,student2479@university.com,Female,24,Business,98.77,75.07,66.83,97.51,97.73,5.4,96.93,81.7165,B,20.0,No,No,Bachelor's,Low,5,8.4
+S3483,Liam,Smith,student2483@university.com,Male,21,Engineering,64.47,83.31,89.34,70.8,62.27,79.80000000000001,85.42,81.2945,B,20.2,Yes,Yes,Bachelor's,Medium,8,6.5
+S3486,Emma,Brown,student2486@university.com,Male,20,Business,98.39,64.5,87.25,74.8,69.22,97.8,99.16,84.26749999999998,B,13.6,No,Yes,Bachelor's,High,4,8.9
+S3506,Ali,Davis,student2506@university.com,Female,18,Business,57.6,66.26,89.07,84.52,98.4,23.0,93.65,83.9695,B,15.2,Yes,Yes,PhD,High,9,4.8
+S3509,Maria,Williams,student2509@university.com,Male,19,Mathematics,64.01,87.96,98.47,96.98,55.63,58.8,78.6,84.44149999999999,B,13.8,No,No,PhD,High,4,4.3
+S3510,Maria,Jones,student2510@university.com,Male,22,Business,85.72,83.52,97.43,67.29,76.95,45.9,97.62,86.255,B,11.5,No,Yes,None,Medium,4,5.1
+S3529,Ahmed,Brown,student2529@university.com,Male,23,CS,61.8,72.28,79.32,71.04,95.61,69.1,93.12,82.28,B,14.5,No,Yes,Bachelor's,Medium,7,7.1
+S3553,Maria,Williams,student2553@university.com,Male,20,Engineering,76.6,75.7,97.18,92.12,55.21,57.8,75.06,80.397,B,19.7,No,Yes,Master's,Medium,9,7.3
+S3554,Ali,Williams,student2554@university.com,Male,19,Business,58.83,52.45,85.21,93.65,61.64,86.6,92.48,81.4555,B,22.5,No,Yes,High School,High,9,4.4
+S3577,Ahmed,Davis,student2577@university.com,Female,21,Business,81.55,88.87,91.6,94.11,96.51,53.6,71.25,84.053,B,16.3,No,No,High School,High,2,6.9
+S3579,Sara,Brown,student2579@university.com,Male,22,Business,66.98,87.9,55.08,89.82,84.75,69.5,94.17,80.629,B,25.7,No,No,PhD,High,6,8.4
+S3590,Sara,Jones,student2590@university.com,Male,20,Mathematics,59.69,76.77,90.88,97.26,57.28,67.4,81.0,82.2225,B,26.2,No,No,PhD,High,1,8.0
+S3600,Emma,Smith,student2600@university.com,Female,18,Business,95.3,81.88,91.65,92.73,91.23,91.0,73.52,84.833,B,9.5,No,Yes,High School,Low,2,6.5
+S3610,Liam,Davis,student2610@university.com,Male,18,Business,82.34,70.06,71.25,89.34,62.66,99.1,96.97,82.0345,B,22.8,Yes,No,Master's,Low,9,7.8
+S3612,Sara,Jones,student2612@university.com,Female,19,Mathematics,67.23,81.16,91.08,61.13,75.62,87.10000000000001,95.88,84.7945,B,12.4,Yes,No,High School,High,3,5.9
+S3623,Liam,Johnson,student2623@university.com,Male,24,CS,50.8,99.88,94.47,66.61,65.66,75.5,85.53,84.59100000000001,B,22.0,No,No,None,High,9,7.9
+S3624,Maria,Davis,student2624@university.com,Male,22,CS,78.12,90.31,95.87,64.02,58.16,83.5,96.31,86.001,B,7.4,No,No,None,High,2,6.5
+S3629,Omar,Johnson,student2629@university.com,Male,18,Mathematics,97.95,52.71,77.9,84.74,86.99,79.2,97.82,82.0975,B,25.5,No,No,High School,High,2,4.3
+S3630,John,Smith,student2630@university.com,Male,18,Mathematics,75.76,55.36,96.84,84.71,86.98,32.2,90.95,82.8135,B,11.9,Yes,Yes,None,High,6,8.9
+S3642,Ahmed,Brown,student2642@university.com,Male,22,CS,82.73,72.88,90.99,99.15,71.08,41.900000000000006,81.81,82.298,B,9.1,No,Yes,Master's,Low,8,6.2
+S3651,Ahmed,Johnson,student2651@university.com,Male,23,Business,60.1,78.35,65.49,75.35,93.05,55.4,97.04,80.61449999999999,B,20.0,Yes,No,PhD,High,5,7.2
+S3652,Liam,Brown,student2652@university.com,Male,19,Mathematics,57.73,52.68,85.27,94.24,79.71,30.2,98.54,82.3985,B,13.7,Yes,Yes,Bachelor's,Low,2,7.8
+S3654,Omar,Davis,student2654@university.com,Female,22,CS,76.46,78.78,98.75,60.62,58.68,98.9,98.44,85.9425,B,8.4,No,No,Bachelor's,Low,6,4.1
+S3664,Emma,Williams,student2664@university.com,Female,19,Business,67.26,71.21,97.85,85.46,75.16,76.10000000000001,93.48,87.32799999999999,B,27.2,Yes,Yes,PhD,Medium,3,5.5
+S3668,Ali,Smith,student2668@university.com,Female,22,Business,80.84,89.89,65.39,83.45,99.0,1.0,96.76,81.3265,B,21.2,No,Yes,Master's,Medium,3,4.7
+S3670,John,Brown,student2670@university.com,Female,22,Engineering,70.65,89.97,80.29,84.86,87.18,6.7,90.19,82.407,B,18.6,No,Yes,Master's,High,9,6.8
+S3681,Omar,Smith,student2681@university.com,Male,20,Engineering,94.8,98.36,93.28,77.42,95.31,99.8,65.34,83.81,B,8.7,Yes,No,Master's,Medium,10,8.7
+S3688,Ahmed,Brown,student2688@university.com,Male,18,Business,85.41,83.97,99.98,69.69,63.54,85.0,84.98,84.142,B,9.0,No,Yes,Bachelor's,Medium,1,4.1
+S3693,Maria,Johnson,student2693@university.com,Male,22,Business,80.57,99.83,87.61,90.9,95.67,1.0,73.89,82.29599999999999,B,24.3,Yes,No,Bachelor's,Medium,9,5.2
+S3699,Sara,Johnson,student2699@university.com,Female,21,Mathematics,85.74,76.45,76.97,93.8,57.3,94.1,95.13,83.754,B,5.1,Yes,No,PhD,High,6,7.0
+S3710,Sara,Davis,student2710@university.com,Female,21,CS,65.03,59.53,92.62,74.8,77.71,5.4,97.86,80.70349999999999,B,6.5,No,No,None,Low,10,5.7
+S3720,Emma,Smith,student2720@university.com,Male,23,Business,54.66,69.78,97.5,69.69,92.78,10.4,89.83,82.04249999999999,B,19.7,No,No,Master's,Medium,10,8.8
+S3725,Sara,Smith,student2725@university.com,Male,24,Engineering,70.43,62.6,96.76,59.78,73.75,50.7,92.23,80.12599999999999,B,15.9,No,Yes,None,Low,4,8.5
+S3738,Maria,Brown,student2738@university.com,Female,24,Engineering,58.48,85.97,98.54,95.09,59.14,83.3,63.88,81.037,B,22.4,Yes,No,PhD,Low,7,7.1
+S3749,Emma,Johnson,student2749@university.com,Male,21,Mathematics,68.9,97.89,93.9,91.11,81.2,49.3,94.99,90.90700000000001,A,20.4,No,No,None,Medium,3,6.7
+S3753,Emma,Jones,student2753@university.com,Male,19,Business,66.42,55.4,95.34,62.33,79.33,40.3,95.49,80.08949999999999,B,27.4,No,Yes,Master's,Low,8,8.5
+S3771,Ali,Davis,student2771@university.com,Male,21,Business,71.63,81.59,81.15,90.55,61.42,46.8,93.44,82.6225,B,23.6,Yes,No,PhD,Low,2,5.9
+S3775,Maria,Jones,student2775@university.com,Male,24,Engineering,94.32,94.29,96.5,62.66,99.23,14.6,89.6,85.2005,B,21.1,Yes,Yes,Bachelor's,Medium,5,5.8
+S3780,John,Jones,student2780@university.com,Male,19,Engineering,61.95,89.93,90.19,98.52,62.35,45.6,71.02,80.636,B,23.2,Yes,No,Master's,Medium,3,6.9
+S3792,Ali,Jones,student2792@university.com,Female,21,Mathematics,74.04,51.92,78.74,90.72,97.03,52.2,91.01,80.697,B,20.1,No,No,High School,High,5,8.2
+S3803,Maria,Williams,student2803@university.com,Female,21,Business,84.01,91.04,94.39,78.98,53.61,6.2,93.25,82.7465,B,18.3,No,No,Master's,Medium,4,8.9
+S3809,Maria,Smith,student2809@university.com,Male,22,CS,58.05,95.13,87.4,97.63,68.39,26.1,83.43,83.937,B,13.3,No,No,Master's,Low,5,5.5
+S3818,Omar,Johnson,student2818@university.com,Female,24,Mathematics,87.93,91.6,94.73,80.74,87.97,78.4,72.61,84.0335,B,6.7,No,Yes,High School,Low,9,8.8
+S3821,John,Smith,student2821@university.com,Male,22,CS,75.83,90.79,68.04,77.62,84.26,87.5,90.49,82.21950000000001,B,25.3,Yes,No,Master's,Medium,8,7.5
+S3822,Ahmed,Smith,student2822@university.com,Female,24,Engineering,99.59,82.5,95.67,66.39,92.76,55.9,81.43,82.751,B,20.4,No,No,Master's,High,9,8.2
+S3823,Maria,Johnson,student2823@university.com,Male,21,Engineering,52.73,89.07,86.16,93.85,87.71,4.6000000000000005,92.81,85.82199999999999,B,27.0,No,No,PhD,Medium,9,8.3
+S3824,Sara,Brown,student2824@university.com,Female,19,Business,74.55,72.63,89.89,93.23,60.14,89.1,75.75,80.5455,B,6.6,No,No,None,Medium,6,6.3
+S3826,Sara,Smith,student2826@university.com,Male,19,CS,57.99,73.64,87.51,95.0,87.87,34.2,84.21,82.93350000000001,B,6.7,Yes,Yes,Master's,Low,1,7.3
+S3835,John,Davis,student2835@university.com,Male,24,Mathematics,81.37,62.86,81.21,73.05,86.4,64.6,93.01,80.46199999999999,B,8.9,Yes,No,Master's,Medium,4,6.8
+S3850,Liam,Williams,student2850@university.com,Male,23,Mathematics,55.28,98.8,98.87,98.68,57.93,30.1,82.86,86.4955,B,12.7,No,No,PhD,High,7,8.9
+S3852,John,Smith,student2852@university.com,Male,19,Mathematics,86.55,68.22,94.85,97.65,65.76,66.2,97.23,87.648,B,13.9,No,No,PhD,Low,4,7.6
+S3862,Omar,Davis,student2862@university.com,Female,18,Business,58.15,77.83,81.67,79.39,97.65,61.8,95.72,85.5715,B,23.1,Yes,Yes,Bachelor's,Low,6,4.9
+S3864,Sara,Jones,student2864@university.com,Female,22,Business,52.17,75.02,94.09,82.66,99.0,48.4,88.51,86.0475,B,18.9,No,Yes,Master's,High,5,5.8
+S3866,Maria,Jones,student2866@university.com,Female,24,CS,69.0,76.21,93.58,94.75,72.22,2.9,78.87,80.06700000000001,B,26.6,No,Yes,None,Medium,2,8.1
+S3868,Maria,Brown,student2868@university.com,Male,19,Engineering,82.66,76.55,84.21,85.85,71.66,45.7,84.99,80.36049999999999,B,21.4,Yes,Yes,None,High,10,5.9
+S3874,Liam,Jones,student2874@university.com,Female,24,Engineering,82.07,98.57,95.11,77.84,91.22,71.7,78.79,86.583,B,29.8,No,Yes,Bachelor's,High,1,6.2
+S3876,Sara,Brown,student2876@university.com,Male,18,Mathematics,70.15,97.39,96.22,65.16,98.97,91.0,93.65,90.9795,A,13.3,No,Yes,Master's,High,6,8.1
+S3898,Sara,Brown,student2898@university.com,Male,23,CS,71.16,90.81,90.0,77.36,79.27,30.4,93.0,85.07249999999999,B,29.2,No,No,Master's,High,4,6.5
+S3910,Liam,Smith,student2910@university.com,Female,24,Engineering,69.78,56.25,96.52,97.47,75.56,47.2,94.64,85.496,B,17.7,Yes,Yes,None,Medium,1,4.4
+S3914,Ali,Johnson,student2914@university.com,Female,23,Mathematics,67.42,92.83,61.54,85.31,92.77,70.3,90.87,82.159,B,7.3,No,No,None,Low,7,6.5
+S3916,John,Davis,student2916@university.com,Female,22,Business,82.42,98.21,69.95,94.86,90.81,30.6,80.75,81.284,B,17.1,Yes,No,Bachelor's,Medium,1,7.6
+S3929,Liam,Jones,student2929@university.com,Male,23,Business,97.05,53.13,93.32,86.27,97.2,66.9,85.61,82.988,B,24.5,No,Yes,Master's,Medium,8,7.3
+S3930,Emma,Johnson,student2930@university.com,Female,22,Mathematics,93.57,85.51,80.67,81.81,61.33,58.1,91.58,81.7775,B,15.9,Yes,No,PhD,Medium,5,6.2
+S3962,Liam,Jones,student2962@university.com,Male,23,Engineering,64.85,54.02,99.55,61.4,79.02,88.80000000000001,96.95,83.6275,B,15.3,Yes,No,Master's,Low,6,4.9
+S3965,Omar,Jones,student2965@university.com,Male,18,Business,74.57,57.82,88.28,92.11,86.76,58.6,91.11,83.4985,B,10.1,No,No,None,Low,4,7.6
+S3981,Liam,Williams,student2981@university.com,Male,19,Engineering,53.81,85.14,65.11,99.41,54.52,84.3,88.58,80.201,B,13.3,Yes,Yes,Bachelor's,Low,1,6.4
+S3986,Sara,Jones,student2986@university.com,Male,22,CS,87.07,86.71,76.99,66.59,88.07,60.3,93.63,82.15350000000001,B,11.1,Yes,No,None,Low,10,5.5
+S3987,John,Williams,student2987@university.com,Female,22,Mathematics,66.42,63.61,96.24,94.75,87.2,93.2,73.46,83.232,B,23.2,No,No,Master's,Low,7,5.3
+S3993,Sara,Smith,student2993@university.com,Female,23,CS,61.62,69.59,69.47,65.24,98.41,83.6,99.68,81.517,B,24.7,Yes,Yes,Master's,Low,8,8.6
+S4004,Ahmed,Smith,student3004@university.com,Male,19,Business,89.47,82.45,76.12,99.29,89.44,79.3,98.54,88.762,B,25.3,No,No,High School,Medium,4,7.7
+S4006,Sara,Smith,student3006@university.com,Female,18,Engineering,78.91,90.31,75.04,78.38,99.62,97.4,89.47,85.73649999999999,B,16.4,Yes,No,High School,Medium,7,4.9
+S4032,Omar,Jones,student3032@university.com,Female,19,Mathematics,71.36,90.37,77.88,85.29,57.14,55.1,94.42,82.614,B,12.0,No,No,None,Low,1,5.2
+S4033,Ahmed,Johnson,student3033@university.com,Female,24,Business,94.97,86.8,86.74,70.28,88.77,69.6,88.49,84.151,B,23.2,No,Yes,High School,Medium,8,6.5
+S4036,Ali,Williams,student3036@university.com,Female,18,CS,53.11,97.32,74.07,95.87,71.76,16.299999999999997,92.11,83.11999999999999,B,20.6,Yes,No,Bachelor's,High,4,7.9
+S4057,Maria,Jones,student3057@university.com,Female,18,Business,71.77,95.09,71.47,64.04,75.54,95.6,97.15,83.21600000000001,B,23.6,No,No,Master's,Medium,5,8.7
+S4078,Ahmed,Jones,student3078@university.com,Male,18,CS,91.41,67.92,99.67,70.37,74.31,47.2,96.24,84.324,B,23.2,Yes,Yes,PhD,Low,8,8.9
+S4095,Maria,Johnson,student3095@university.com,Female,21,Business,90.87,96.67,83.31,59.37,82.52,66.5,82.59,80.5875,B,16.8,No,No,Bachelor's,High,3,7.3
+S4107,Maria,Johnson,student3107@university.com,Female,22,Engineering,51.45,58.5,99.46,63.68,61.33,99.9,86.31,80.21300000000001,B,22.5,No,No,Master's,Medium,7,4.6
+S4109,Sara,Johnson,student3109@university.com,Male,24,Business,91.93,99.98,77.86,82.77,89.21,77.6,70.29,80.7655,B,9.6,Yes,Yes,PhD,High,9,6.9
+S4111,Omar,Williams,student3111@university.com,Male,21,Mathematics,56.56,98.5,63.56,89.78,88.38,65.0,82.93,81.099,B,16.9,Yes,No,Bachelor's,Medium,7,6.2
+S4118,Liam,Jones,student3118@university.com,Female,20,Mathematics,91.23,67.9,95.23,94.72,90.78,78.3,77.04,84.3055,B,24.3,No,Yes,Master's,Medium,3,5.0
+S4123,John,Williams,student3123@university.com,Male,19,CS,83.12,80.07,94.32,84.3,52.18,78.0,96.22,86.21950000000001,B,5.0,Yes,Yes,Bachelor's,Low,10,7.6
+S4140,Sara,Davis,student3140@university.com,Male,24,CS,68.94,71.26,88.17,64.11,69.03,75.9,94.32,81.342,B,29.9,Yes,Yes,None,Medium,8,6.3
+S4142,Omar,Johnson,student3142@university.com,Female,21,Business,90.66,70.55,81.86,74.18,88.75,66.3,90.04,81.3765,B,10.9,Yes,No,Master's,Low,6,4.7
+S4190,Sara,Williams,student3190@university.com,Male,18,Business,52.03,81.95,73.43,72.33,86.26,26.3,97.54,80.7025,B,24.1,Yes,Yes,None,Medium,8,7.0
+S4222,Sara,Smith,student3222@university.com,Male,23,Business,93.52,95.91,77.39,78.38,69.91,69.9,87.82,82.323,B,28.5,No,No,None,High,6,6.6
+S4237,John,Smith,student3237@university.com,Male,19,Mathematics,88.31,65.72,73.94,91.6,79.25,81.7,95.66,82.791,B,22.4,No,No,Bachelor's,Low,10,6.3
+S4240,Emma,Davis,student3240@university.com,Female,19,Mathematics,91.36,88.41,59.76,87.88,88.53,81.5,96.46,83.2495,B,19.1,Yes,No,High School,Medium,4,8.9
+S4243,Emma,Jones,student3243@university.com,Female,22,CS,61.85,87.17,92.86,94.01,78.82,56.5,78.91,84.772,B,20.7,No,No,Bachelor's,High,9,4.2
+S4249,Ahmed,Smith,student3249@university.com,Male,18,Mathematics,96.87,99.25,81.99,77.41,79.72,93.4,76.5,82.5885,B,24.6,Yes,Yes,High School,Medium,9,4.2
+S4259,Omar,Williams,student3259@university.com,Female,22,Business,92.54,76.23,79.07,83.15,78.41,83.10000000000001,98.3,85.1605,B,11.5,Yes,No,None,High,4,6.7
+S4262,Ali,Smith,student3262@university.com,Male,20,Business,64.83,94.91,78.8,99.47,97.43,6.5,82.77,83.756,B,22.2,No,Yes,None,Low,4,5.4
+S4268,Liam,Brown,student3268@university.com,Male,20,Business,77.42,64.85,91.48,81.47,93.98,69.2,91.74,85.19800000000001,B,9.2,No,Yes,PhD,High,4,4.4
+S4280,Maria,Johnson,student3280@university.com,Female,20,Mathematics,94.69,77.8,70.49,95.24,87.6,98.1,84.57,82.61449999999999,B,14.7,No,No,High School,Low,3,7.6
+S4282,Ali,Brown,student3282@university.com,Male,20,Mathematics,71.92,78.68,94.14,78.16,82.59,95.3,82.32,84.781,B,11.3,No,Yes,Master's,Medium,5,6.5
+S4292,Ali,Williams,student3292@university.com,Female,18,Engineering,65.97,87.83,82.18,92.69,80.38,55.2,72.14,80.063,B,12.1,No,No,Bachelor's,Low,3,5.7
+S4293,Ahmed,Smith,student3293@university.com,Male,19,Business,54.66,66.29,97.66,72.64,94.21,50.4,87.91,83.5685,B,5.1,Yes,Yes,None,Low,5,8.5
+S4301,Maria,Williams,student3301@university.com,Female,21,Business,65.85,45.81,98.28,87.45,62.27,54.6,89.41,80.339,B,6.5,No,Yes,PhD,High,2,5.0
+S4304,Sara,Davis,student3304@university.com,Male,24,CS,83.07,87.83,99.97,92.06,99.38,24.700000000000003,88.7,89.759,B,14.9,No,Yes,Master's,Low,2,8.3
+S4305,Ahmed,Davis,student3305@university.com,Male,23,Mathematics,66.24,98.1,76.3,97.55,54.29,41.900000000000006,95.41,84.5695,B,29.6,No,Yes,None,Low,5,4.8
+S4318,Omar,Jones,student3318@university.com,Male,20,Mathematics,60.76,82.85,72.17,83.8,89.68,68.8,82.76,80.276,B,14.1,No,Yes,High School,Medium,8,7.6
+S4320,Maria,Williams,student3320@university.com,Female,21,Engineering,54.24,83.66,83.51,94.81,60.15,11.6,95.2,82.803,B,10.3,Yes,Yes,Bachelor's,High,9,8.3
+S4324,John,Brown,student3324@university.com,Female,22,Engineering,76.31,93.45,86.44,92.04,86.48,73.60000000000001,95.75,90.48649999999999,A,16.3,Yes,Yes,Master's,Low,9,4.5
+S4326,John,Smith,student3326@university.com,Female,19,Business,78.64,88.09,76.13,84.03,52.63,87.10000000000001,89.11,81.2015,B,29.9,No,No,Master's,Medium,4,6.3
+S4342,Liam,Jones,student3342@university.com,Female,20,Engineering,77.3,87.34,76.83,90.94,58.77,84.80000000000001,82.47,80.8075,B,27.5,No,Yes,Bachelor's,Low,5,5.6
+S4354,Ahmed,Johnson,student3354@university.com,Male,18,Business,86.96,90.9,66.22,53.59,87.91,81.4,97.97,80.48049999999999,B,13.0,Yes,No,High School,Low,6,7.0
+S4356,Sara,Davis,student3356@university.com,Male,21,Business,72.89,93.54,98.04,92.31,66.43,19.0,90.69,87.1875,B,23.8,No,No,High School,Medium,8,6.9
+S4366,Ali,Jones,student3366@university.com,Female,23,CS,54.48,65.0,89.43,85.84,55.03,85.1,90.69,81.9485,B,16.7,No,No,PhD,High,3,7.5
+S4367,Sara,Jones,student3367@university.com,Male,23,Engineering,84.15,87.36,86.91,95.81,77.81,97.4,74.43,84.18299999999999,B,8.0,Yes,No,Master's,Medium,4,5.4
+S4368,Ali,Johnson,student3368@university.com,Male,24,Mathematics,98.11,65.49,91.87,96.04,67.9,86.6,78.38,81.83099999999999,B,28.1,Yes,Yes,High School,High,5,8.9
+S4374,Emma,Williams,student3374@university.com,Male,24,Mathematics,66.7,83.13,90.04,74.29,90.48,73.3,86.61,84.819,B,23.2,Yes,Yes,Bachelor's,Low,3,6.8
+S4379,Emma,Davis,student3379@university.com,Male,20,CS,67.63,83.31,93.25,51.82,96.18,54.5,92.47,83.666,B,8.9,Yes,No,PhD,Low,7,5.2
+S4387,Ahmed,Brown,student3387@university.com,Female,24,Business,81.53,95.81,98.61,81.77,53.43,71.6,73.35,82.2175,B,8.9,No,No,Bachelor's,Medium,10,5.0
+S4390,Liam,Davis,student3390@university.com,Male,24,Business,82.55,95.63,95.96,95.96,61.56,76.0,90.94,89.9665,B,21.5,No,No,PhD,Medium,9,4.1
+S4394,Ali,Brown,student3394@university.com,Female,19,Engineering,77.19,97.75,94.25,72.92,54.87,99.8,85.11,85.173,B,9.2,Yes,No,Bachelor's,Low,7,4.1
+S4403,Maria,Johnson,student3403@university.com,Male,24,Engineering,66.23,97.74,76.23,55.15,86.19,70.4,93.08,82.054,B,26.7,Yes,Yes,Bachelor's,Low,1,5.0
+S4441,Ahmed,Smith,student3441@university.com,Male,21,Mathematics,98.55,96.14,98.82,74.99,74.17,91.7,86.68,88.3805,B,22.6,No,Yes,None,Medium,1,6.6
+S4450,Maria,Brown,student3450@university.com,Female,18,Business,50.2,86.75,85.27,82.92,93.18,22.5,82.05,81.826,B,7.3,Yes,No,None,High,2,5.9
+S4456,Ali,Johnson,student3456@university.com,Female,24,CS,98.76,95.84,99.91,81.2,52.59,68.7,90.95,87.5125,B,27.2,Yes,No,Master's,Medium,8,5.7
+S4457,Ahmed,Jones,student3457@university.com,Male,23,Mathematics,82.1,68.72,74.71,89.98,78.71,80.39999999999999,88.11,80.8065,B,7.8,No,Yes,None,High,7,4.2
+S4463,Maria,Smith,student3463@university.com,Female,23,Business,99.59,65.99,94.9,96.08,66.16,2.0,99.11,84.4845,B,29.2,Yes,No,Bachelor's,High,1,7.5
+S4489,Emma,Smith,student3489@university.com,Male,23,Business,54.02,84.54,87.47,72.78,90.2,98.8,81.82,83.9715,B,11.2,Yes,Yes,High School,Low,1,7.8
+S4491,Ahmed,Davis,student3491@university.com,Female,24,CS,69.09,96.65,90.2,94.51,84.19,5.9,84.23,85.20700000000001,B,23.4,Yes,No,Master's,Low,4,6.0
+S4495,Ahmed,Williams,student3495@university.com,Male,24,CS,67.74,96.83,97.93,60.67,76.81,95.1,76.52,83.4995,B,5.5,No,No,PhD,Medium,6,5.5
+S4504,Ahmed,Williams,student3504@university.com,Male,23,CS,76.28,71.54,88.23,83.75,75.63,99.6,93.47,85.935,B,6.0,No,Yes,Bachelor's,Low,1,8.5
+S4512,Ahmed,Johnson,student3512@university.com,Female,23,Engineering,60.79,93.41,96.39,55.42,58.34,91.4,93.21,84.789,B,8.0,Yes,Yes,Bachelor's,Low,9,4.1
+S4519,John,Smith,student3519@university.com,Male,24,Engineering,61.27,82.55,97.85,97.95,87.27,70.1,76.59,86.7465,B,25.4,No,Yes,Bachelor's,High,1,8.0
+S4522,Maria,Williams,student3522@university.com,Male,19,Engineering,50.49,74.97,99.96,95.64,82.17,57.8,96.86,90.7465,A,20.8,No,Yes,High School,High,9,6.3
+S4548,Ali,Williams,student3548@university.com,Female,22,CS,76.16,76.92,99.35,98.39,93.17,47.0,78.65,86.396,B,7.7,No,Yes,None,High,6,6.8
+S4554,Maria,Smith,student3554@university.com,Male,19,Engineering,56.05,80.85,95.25,55.56,79.01,89.9,79.89,80.637,B,13.7,Yes,No,Master's,High,7,8.7
+S4561,Liam,Davis,student3561@university.com,Female,18,Engineering,75.09,90.41,96.77,62.63,98.36,78.89999999999999,73.52,82.9855,B,7.7,No,No,PhD,Medium,6,8.1
+S4567,Omar,Johnson,student3567@university.com,Female,24,CS,90.49,90.55,89.46,75.9,50.65,8.9,98.12,82.2785,B,18.5,No,No,Bachelor's,High,4,4.7
+S4571,Emma,Jones,student3571@university.com,Male,23,CS,80.46,49.55,81.97,76.51,81.64,59.0,99.61,80.3985,B,12.4,No,Yes,High School,Medium,3,8.5
+S4572,Liam,Jones,student3572@university.com,Female,20,Business,93.75,85.06,82.35,77.8,83.21,61.4,94.51,84.76050000000001,B,22.9,Yes,No,High School,Medium,1,5.7
+S4578,Liam,Johnson,student3578@university.com,Male,21,CS,53.1,69.33,97.23,95.85,79.07,76.3,84.08,86.0305,B,8.7,No,Yes,Master's,Medium,5,4.1
+S4579,Ahmed,Johnson,student3579@university.com,Male,22,Mathematics,54.49,83.89,67.95,84.3,71.2,31.9,99.62,80.817,B,12.0,Yes,Yes,PhD,High,6,8.8
+S4582,Liam,Jones,student3582@university.com,Male,21,CS,58.47,90.48,94.17,84.47,69.79,76.2,93.39,88.591,B,28.8,Yes,No,Bachelor's,High,10,8.9
+S4584,Ali,Smith,student3584@university.com,Female,21,Business,50.06,98.48,93.9,69.26,86.82,17.7,99.35,88.008,B,12.0,No,No,Master's,Low,2,5.8
+S4585,Omar,Smith,student3585@university.com,Female,21,Business,64.12,78.89,89.19,85.63,85.32,98.3,77.54,83.68449999999999,B,9.2,No,Yes,Master's,Medium,7,4.2
+S4602,Ahmed,Brown,student3602@university.com,Female,22,Engineering,77.5,76.91,70.0,80.27,85.43,25.3,98.99,80.582,B,29.1,Yes,Yes,None,High,9,7.6
+S4605,Omar,Johnson,student3605@university.com,Female,23,Engineering,63.49,94.01,98.64,79.9,85.55,82.0,75.37,86.0125,B,9.8,Yes,No,Master's,Low,4,8.1
+S4609,Maria,Smith,student3609@university.com,Female,20,Business,95.26,86.23,96.74,95.54,77.52,71.10000000000001,86.29,88.64450000000001,B,14.8,No,Yes,Master's,Medium,3,5.5
+S4612,Omar,Williams,student3612@university.com,Female,21,Engineering,50.37,93.96,83.46,92.52,55.84,90.8,94.23,87.23,B,22.8,Yes,Yes,Master's,High,6,7.7
+S4628,Liam,Brown,student3628@university.com,Male,20,Mathematics,82.79,93.72,82.47,87.56,92.09,23.8,79.61,82.0915,B,21.3,Yes,Yes,None,Low,9,7.2
+S4632,Omar,Davis,student3632@university.com,Male,19,Business,64.0,66.29,80.36,87.08,73.85,9.1,97.46,80.17349999999999,B,6.0,No,No,None,Medium,9,6.2
+S4635,Liam,Davis,student3635@university.com,Male,23,CS,81.91,59.98,78.77,93.51,88.22,62.3,84.79,80.09,B,17.1,No,Yes,None,Low,10,4.8
+S4640,Sara,Johnson,student3640@university.com,Male,20,CS,89.75,80.47,97.45,61.65,96.38,0.6,86.56,81.31649999999999,B,19.3,Yes,No,PhD,High,4,6.5
+S4643,Maria,Jones,student3643@university.com,Male,18,CS,99.64,45.65,96.49,79.16,72.74,23.6,98.15,80.743,B,5.8,No,No,None,Medium,10,7.0
+S4660,Liam,Brown,student3660@university.com,Female,23,Engineering,67.51,52.79,95.33,84.45,81.87,30.3,90.62,81.3065,B,13.0,No,No,High School,Low,7,4.1
+S4662,Emma,Johnson,student3662@university.com,Female,23,Mathematics,81.12,79.64,81.33,98.87,64.65,50.5,90.64,83.291,B,14.8,Yes,No,PhD,High,1,8.8
+S4668,Liam,Smith,student3668@university.com,Male,22,Mathematics,93.93,69.28,90.21,91.11,50.61,85.5,83.64,81.03899999999999,B,9.2,Yes,Yes,Bachelor's,High,6,5.5
+S4669,Liam,Brown,student3669@university.com,Male,23,CS,89.18,49.8,96.48,89.48,63.82,56.0,90.35,81.29899999999999,B,15.5,No,Yes,Bachelor's,Low,4,4.4
+S4681,Liam,Brown,student3681@university.com,Female,23,CS,83.59,54.71,95.09,99.19,79.61,43.4,93.06,84.9065,B,29.1,No,No,High School,Low,1,5.5
+S4688,Emma,Brown,student3688@university.com,Female,23,Mathematics,58.13,93.38,76.59,70.84,98.59,12.7,91.15,81.6195,B,11.7,Yes,No,None,Medium,4,4.8
+S4690,Emma,Brown,student3690@university.com,Male,23,CS,53.83,97.04,87.01,98.49,70.53,91.8,67.95,83.11000000000001,B,15.7,Yes,Yes,Bachelor's,Medium,7,7.0
+S4692,Ahmed,Williams,student3692@university.com,Female,19,CS,76.52,99.61,86.85,78.91,95.53,28.700000000000003,91.98,87.07249999999999,B,8.5,No,No,Master's,Medium,5,4.8
+S4693,Maria,Davis,student3693@university.com,Female,18,Mathematics,69.84,78.66,71.25,89.62,89.68,67.8,88.92,82.0885,B,21.2,Yes,Yes,High School,Medium,6,6.6
+S4703,Emma,Davis,student3703@university.com,Male,24,Business,51.32,76.84,78.07,82.61,61.34,76.10000000000001,89.8,80.314,B,16.2,Yes,Yes,Master's,Low,3,6.2
+S4712,Ahmed,Davis,student3712@university.com,Male,19,Mathematics,70.31,83.51,90.8,80.1,72.63,42.5,94.26,84.9075,B,23.3,Yes,Yes,High School,Medium,10,8.6
+S4715,Emma,Williams,student3715@university.com,Female,22,Engineering,96.7,92.71,92.23,61.36,76.32,9.6,97.93,83.65899999999999,B,23.0,No,Yes,Bachelor's,Low,10,4.9
+S4720,Omar,Jones,student3720@university.com,Female,21,Mathematics,61.49,94.25,76.08,95.79,76.43,10.3,83.48,80.728,B,23.5,Yes,No,None,High,8,7.8
+S4728,John,Jones,student3728@university.com,Male,19,Engineering,77.04,63.06,89.55,79.15,90.12,4.699999999999999,93.85,81.121,B,20.1,Yes,No,Bachelor's,Low,8,5.0
+S4731,Maria,Smith,student3731@university.com,Male,23,Business,76.38,75.34,87.33,50.45,92.22,75.6,94.78,82.137,B,7.1,Yes,Yes,Master's,Low,3,8.2
+S4735,Sara,Smith,student3735@university.com,Male,18,Mathematics,69.41,98.23,91.88,53.72,95.73,72.69999999999999,94.12,87.20649999999999,B,16.3,Yes,Yes,None,Low,10,7.1
+S4747,Maria,Johnson,student3747@university.com,Female,23,Mathematics,66.28,85.69,98.69,64.38,97.79,3.0,76.94,80.19399999999999,B,9.2,Yes,Yes,PhD,High,1,8.1
+S4762,Omar,Brown,student3762@university.com,Female,18,Engineering,72.7,96.46,74.84,76.73,56.75,96.2,86.69,81.1805,B,18.0,No,No,None,High,10,8.6
+S4778,Ali,Johnson,student3778@university.com,Female,23,Mathematics,96.04,54.85,93.48,84.96,65.1,99.4,83.52,80.8775,B,18.9,Yes,Yes,High School,Medium,10,8.2
+S4789,Ahmed,Williams,student3789@university.com,Female,22,Business,77.26,90.1,95.39,68.29,87.31,90.7,86.09,86.699,B,29.5,Yes,Yes,PhD,High,6,7.0
+S4791,Emma,Jones,student3791@university.com,Female,23,Business,97.06,92.76,66.7,81.41,64.96,94.4,94.35,82.3215,B,24.5,Yes,No,None,High,10,8.3
+S4808,Ali,Johnson,student3808@university.com,Female,21,Business,73.41,96.47,97.27,72.98,67.19,90.7,89.97,87.98,B,9.3,Yes,Yes,None,Low,3,8.4
+S4812,Sara,Smith,student3812@university.com,Male,21,Engineering,56.92,59.99,96.17,76.65,80.18,20.4,88.27,80.0575,B,19.9,Yes,No,Bachelor's,High,8,7.1
+S4816,John,Davis,student3816@university.com,Male,20,Engineering,75.93,92.21,83.09,84.12,88.8,39.7,86.3,83.977,B,24.1,No,No,None,High,2,5.8
+S4827,Omar,Johnson,student3827@university.com,Female,23,Business,55.39,65.9,54.11,91.24,84.97,93.4,99.8,80.2055,B,11.3,Yes,No,Bachelor's,Low,8,4.8
+S4828,Ahmed,Davis,student3828@university.com,Female,21,Mathematics,69.67,84.58,86.21,67.75,85.5,90.7,99.5,87.33699999999999,B,7.3,No,Yes,None,Low,10,5.4
+S4839,Emma,Brown,student3839@university.com,Male,23,Business,54.42,82.77,90.83,86.76,78.97,29.6,88.9,84.184,B,15.0,No,Yes,High School,Low,5,5.2
+S4840,Liam,Smith,student3840@university.com,Male,19,Business,86.48,73.17,62.87,98.55,93.44,25.9,97.21,81.2775,B,29.4,Yes,No,High School,Medium,5,6.8
+S4859,Ahmed,Smith,student3859@university.com,Male,22,Engineering,86.61,86.61,95.99,90.0,84.32,82.69999999999999,90.65,90.251,A,28.8,No,Yes,PhD,High,2,7.3
+S4866,Emma,Brown,student3866@university.com,Male,19,Mathematics,63.56,69.82,99.68,75.16,76.39,34.6,95.19,84.593,B,17.3,Yes,No,PhD,Medium,1,7.4
+S4870,Sara,Jones,student3870@university.com,Male,20,Mathematics,89.12,70.45,83.98,59.87,93.79,52.3,97.0,81.637,B,14.7,No,Yes,PhD,High,5,5.3
+S4872,Omar,Johnson,student3872@university.com,Female,23,Mathematics,59.13,94.29,44.44,98.39,75.4,98.5,92.64,80.269,B,10.1,No,No,High School,Medium,2,5.1
+S4873,Maria,Davis,student3873@university.com,Female,21,Engineering,55.81,89.11,90.5,84.88,61.54,39.8,81.96,81.4555,B,12.7,No,No,Master's,High,6,6.6
+S4874,Maria,Davis,student3874@university.com,Female,23,Mathematics,91.92,83.55,97.65,56.05,75.73,55.1,90.57,82.8515,B,13.1,Yes,Yes,Bachelor's,High,7,5.0
+S4880,Emma,Brown,student3880@university.com,Female,18,CS,50.94,74.88,94.7,93.21,51.28,10.9,93.35,82.56649999999999,B,14.6,Yes,No,None,Medium,1,8.4
+S4887,Ahmed,Smith,student3887@university.com,Male,21,Engineering,68.08,82.67,90.26,83.74,70.06,83.9,97.99,88.1245,B,27.3,No,Yes,None,Low,10,5.3
+S4888,Omar,Jones,student3888@university.com,Male,18,Mathematics,87.82,86.46,67.15,58.63,95.27,83.9,97.51,81.52600000000001,B,7.4,Yes,No,None,Medium,3,4.5
+S4897,Ali,Johnson,student3897@university.com,Female,21,CS,80.4,96.43,78.88,90.94,84.22,83.80000000000001,74.98,82.9315,B,14.2,Yes,No,Master's,High,6,5.3
+S4908,John,Johnson,student3908@university.com,Female,21,CS,73.09,99.13,97.54,78.77,94.09,58.7,85.28,88.998,B,28.7,Yes,Yes,Bachelor's,High,7,6.3
+S4948,Ahmed,Johnson,student3948@university.com,Male,19,Business,85.62,56.96,82.95,79.2,97.25,25.5,93.79,80.2985,B,9.1,No,No,Master's,Medium,2,8.4
+S4966,Ahmed,Williams,student3966@university.com,Male,24,Engineering,64.1,85.76,83.43,71.09,91.84,20.0,94.58,82.943,B,5.5,Yes,No,Master's,Medium,9,6.5
+S4967,Maria,Jones,student3967@university.com,Female,24,Business,64.39,99.83,89.13,96.3,92.29,21.4,88.29,88.488,B,23.5,Yes,No,Bachelor's,Medium,9,7.8
+S4969,Sara,Davis,student3969@university.com,Female,22,Engineering,67.99,92.62,59.35,89.04,96.05,30.1,97.68,82.50050000000002,B,12.9,Yes,Yes,Bachelor's,Low,10,9.0
+S4977,Liam,Johnson,student3977@university.com,Female,24,Mathematics,55.61,82.91,98.35,73.18,76.11,84.2,90.6,87.00200000000001,B,25.8,No,Yes,Bachelor's,Medium,8,5.0
+S4978,Ali,Jones,student3978@university.com,Female,18,Mathematics,69.05,84.14,89.14,87.6,88.69,5.9,83.73,82.32900000000001,B,8.8,No,Yes,Bachelor's,High,2,6.5
+S4980,Emma,Brown,student3980@university.com,Male,24,Engineering,70.87,86.13,83.21,57.54,86.73,65.1,98.52,83.83699999999999,B,20.1,Yes,No,PhD,Low,9,6.9
+S4986,Maria,Davis,student3986@university.com,Female,18,Business,57.03,53.32,78.8,96.39,92.32,67.1,97.46,83.9815,B,11.5,No,No,None,High,3,7.3
+S4997,Sara,Davis,student3997@university.com,Male,20,Engineering,65.35,74.69,77.21,74.68,71.26,86.30000000000001,95.35,81.75399999999999,B,9.6,No,No,High School,High,1,6.6
+S5010,Emma,Davis,student4010@university.com,Female,21,Business,82.9,84.32,86.81,87.03,90.11,48.9,93.6,86.941,B,20.4,No,No,PhD,High,3,8.4
+S5016,Maria,Johnson,student4016@university.com,Male,22,Engineering,70.55,80.29,94.43,73.06,77.96,64.4,75.47,80.267,B,7.5,Yes,No,Bachelor's,High,9,8.1
+S5028,Maria,Smith,student4028@university.com,Male,18,Engineering,78.74,90.99,88.81,94.85,70.65,88.9,94.37,89.8995,B,16.0,No,Yes,Bachelor's,High,4,6.9
+S5029,Sara,Jones,student4029@university.com,Male,24,Mathematics,70.78,87.86,95.75,89.4,77.5,57.0,76.03,83.9355,B,23.5,Yes,Yes,Bachelor's,Medium,5,6.5
+S5050,Liam,Johnson,student4050@university.com,Male,24,Business,98.6,91.37,70.23,94.06,68.12,99.8,94.29,85.461,B,15.0,Yes,Yes,Bachelor's,High,7,5.2
+S5051,Emma,Smith,student4051@university.com,Female,23,Business,85.87,94.17,63.07,87.39,95.83,53.2,89.52,82.1005,B,25.7,Yes,No,Master's,Medium,5,8.5
+S5053,Ahmed,Smith,student4053@university.com,Female,18,Mathematics,50.66,66.82,89.24,77.65,70.94,71.39999999999999,99.19,84.4015,B,15.8,Yes,No,PhD,Medium,10,7.8
+S5058,John,Johnson,student4058@university.com,Male,18,Business,71.45,55.89,88.68,68.65,74.13,60.6,99.38,81.10799999999999,B,24.6,Yes,Yes,PhD,Medium,7,7.1
+S5063,Ali,Davis,student4063@university.com,Male,18,Business,81.58,97.27,73.62,65.01,62.77,75.9,91.81,80.362,B,20.8,Yes,Yes,Bachelor's,Medium,9,7.0
+S5071,Ahmed,Smith,student4071@university.com,Female,19,CS,51.25,94.32,89.37,97.59,93.04,99.4,82.29,90.09,A,7.6,No,Yes,Master's,High,3,4.9
+S5074,Sara,Williams,student4074@university.com,Male,24,Business,65.93,87.55,89.99,89.62,75.12,48.4,86.96,85.09299999999999,B,6.3,Yes,Yes,High School,Low,10,6.2
+S5089,Maria,Smith,student4089@university.com,Male,18,Engineering,63.46,68.38,89.23,93.28,70.37,39.3,99.8,85.49849999999999,B,21.7,No,Yes,PhD,Low,7,7.8
+S5090,Sara,Davis,student4090@university.com,Female,24,Engineering,80.35,67.9,64.99,90.96,85.93,68.60000000000001,97.8,81.4395,B,9.7,Yes,Yes,Master's,Medium,4,7.3
+S5095,Ali,Smith,student4095@university.com,Male,24,Mathematics,61.49,94.41,78.93,83.66,71.26,48.7,96.72,85.02000000000001,B,7.2,Yes,Yes,None,High,4,8.0
+S5099,Emma,Brown,student4099@university.com,Male,18,Business,71.53,84.92,91.19,60.39,81.08,75.0,87.73,82.771,B,5.1,No,Yes,High School,Low,3,7.8
+S5101,Sara,Davis,student4101@university.com,Male,24,Business,85.71,96.5,88.46,78.66,59.05,11.3,93.31,82.85199999999999,B,22.3,No,Yes,Bachelor's,Medium,10,7.5
+S5102,Ali,Jones,student4102@university.com,Female,24,Business,60.89,77.26,86.45,80.63,80.66,65.0,84.21,81.875,B,14.8,No,Yes,None,Low,9,4.5
+S5110,Sara,Jones,student4110@university.com,Female,23,CS,71.43,45.6,92.32,57.43,95.68,72.30000000000001,95.87,80.4785,B,26.1,No,No,Bachelor's,High,7,4.5
+S5111,Sara,Williams,student4111@university.com,Male,23,Engineering,61.69,84.14,83.12,77.26,59.29,69.7,98.12,83.84,B,28.7,No,No,Bachelor's,High,5,5.7
+S5116,Ahmed,Davis,student4116@university.com,Male,24,Engineering,93.04,98.31,88.07,55.14,51.65,5.9,99.98,80.489,B,17.8,No,No,PhD,Low,4,4.3
+S5117,Omar,Brown,student4117@university.com,Male,24,Mathematics,50.48,92.1,94.87,53.24,99.25,91.9,93.46,88.0765,B,28.1,Yes,No,Bachelor's,Medium,5,6.9
+S5118,Emma,Brown,student4118@university.com,Male,19,CS,98.32,77.58,61.25,86.23,91.25,76.8,96.66,81.84700000000001,B,8.7,Yes,Yes,None,Low,4,6.0
+S5119,Maria,Brown,student4119@university.com,Male,23,Mathematics,67.07,89.14,82.35,82.02,81.72,58.5,81.18,81.71249999999999,B,16.9,No,Yes,PhD,Low,9,4.9
+S5129,John,Johnson,student4129@university.com,Female,22,CS,73.16,76.51,86.43,97.17,88.87,74.0,66.45,80.1815,B,5.4,Yes,Yes,PhD,Low,1,4.6
+S5130,Omar,Johnson,student4130@university.com,Male,21,Engineering,54.5,61.44,97.99,90.24,74.54,14.0,87.85,81.7585,B,8.9,Yes,Yes,Master's,High,8,4.7
+S5149,Maria,Jones,student4149@university.com,Male,21,Engineering,63.97,81.75,99.41,85.12,80.77,99.6,61.45,81.375,B,13.2,Yes,No,PhD,Medium,8,4.2
+S5161,Sara,Davis,student4161@university.com,Male,23,Engineering,76.68,86.74,57.81,93.1,55.65,92.2,98.51,81.1565,B,27.8,Yes,Yes,Bachelor's,High,5,5.1
+S5177,John,Johnson,student4177@university.com,Female,19,CS,69.04,79.56,84.8,79.97,78.6,36.7,84.15,80.0695,B,18.5,Yes,No,PhD,High,6,6.0
+S5193,Ahmed,Jones,student4193@university.com,Female,24,Engineering,90.44,96.27,80.15,85.57,86.89,8.4,97.96,85.81049999999999,B,28.6,No,Yes,None,Medium,4,8.9
+S5209,Sara,Jones,student4209@university.com,Male,23,Mathematics,56.49,96.34,91.44,91.23,73.56,20.6,71.57,80.85249999999999,B,9.5,Yes,Yes,High School,Low,6,7.8
+S5218,Liam,Davis,student4218@university.com,Female,23,CS,80.9,58.09,82.34,89.07,93.23,97.9,80.01,80.88,B,17.2,No,No,None,Medium,10,5.2
+S5221,Maria,Jones,student4221@university.com,Female,22,CS,65.33,91.65,94.52,86.67,79.37,95.4,80.71,87.298,B,16.7,Yes,No,High School,Low,4,6.2
+S5222,Ali,Smith,student4222@university.com,Male,20,Engineering,70.35,78.03,83.84,89.19,62.34,20.5,90.46,80.44,B,8.0,No,Yes,Master's,Medium,9,5.7
+S5228,Maria,Williams,student4228@university.com,Female,19,Engineering,53.38,78.94,71.03,96.7,58.69,95.9,96.37,83.6785,B,16.0,Yes,Yes,None,Medium,6,4.8
+S5249,Ahmed,Jones,student4249@university.com,Male,23,Mathematics,86.69,75.8,95.31,62.54,89.18,76.10000000000001,84.98,82.7955,B,18.0,Yes,No,Bachelor's,High,3,4.1
+S5252,Ahmed,Smith,student4252@university.com,Male,23,Engineering,76.98,88.43,94.33,62.23,85.13,77.8,73.28,80.5685,B,8.7,No,Yes,High School,Medium,4,6.6
+S5283,Emma,Williams,student4283@university.com,Male,20,Mathematics,96.54,95.6,96.84,82.23,64.99,40.2,82.01,83.9965,B,7.4,Yes,No,Bachelor's,Low,9,8.4
+S5287,Ali,Smith,student4287@university.com,Male,22,Engineering,99.54,71.6,80.17,95.8,68.73,57.6,95.33,83.5045,B,11.7,Yes,No,High School,Medium,6,8.1
+S5310,Ahmed,Johnson,student4310@university.com,Female,24,CS,90.48,44.51,81.85,96.77,78.78,54.6,95.35,80.8675,B,11.1,No,Yes,Bachelor's,Medium,8,5.2
+S5311,John,Brown,student4311@university.com,Male,22,CS,97.52,85.0,63.36,86.41,92.86,33.0,93.59,80.5645,B,27.9,Yes,No,High School,Low,10,7.8
+S5315,John,Williams,student4315@university.com,Male,22,Mathematics,83.11,93.4,96.66,51.54,91.04,60.7,96.56,87.013,B,18.2,No,Yes,PhD,Low,3,6.3
+S5319,John,Davis,student4319@university.com,Female,18,Business,53.06,90.52,82.83,86.51,76.83,9.9,85.85,81.195,B,6.5,No,Yes,PhD,Medium,7,5.6
+S5320,Ali,Williams,student4320@university.com,Male,24,Mathematics,92.23,72.39,80.51,92.19,61.64,90.8,91.07,82.8395,B,9.5,No,Yes,PhD,Low,3,8.4
+S5348,Maria,Johnson,student4348@university.com,Female,22,Business,93.44,63.99,97.19,73.86,75.89,75.0,96.33,85.213,B,14.0,No,No,Master's,Medium,7,8.2
+S5364,John,Williams,student4364@university.com,Male,18,Business,68.62,90.11,90.43,89.9,87.26,40.2,97.51,89.598,B,12.9,No,Yes,None,Low,8,5.9
+S5379,Omar,Johnson,student4379@university.com,Male,24,CS,52.09,49.19,84.07,98.58,61.23,91.9,88.11,80.33399999999999,B,25.3,No,Yes,Bachelor's,High,1,6.7
+S5381,John,Williams,student4381@university.com,Male,19,CS,81.14,79.36,77.24,76.64,83.67,72.69999999999999,90.11,81.74499999999999,B,12.4,No,Yes,None,Low,5,8.8
+S5386,Omar,Williams,student4386@university.com,Male,20,Business,75.3,47.34,90.86,76.93,64.6,99.0,94.24,81.0375,B,22.2,Yes,No,PhD,High,5,5.7
+S5388,John,Brown,student4388@university.com,Female,21,Engineering,52.33,91.89,80.87,72.59,63.21,55.4,89.71,80.8935,B,25.4,Yes,Yes,Master's,High,7,5.0
+S5389,Sara,Jones,student4389@university.com,Male,20,CS,75.99,91.44,96.86,99.75,66.99,60.9,92.49,90.38449999999999,A,26.8,Yes,No,Bachelor's,Medium,1,8.8
+S5396,Liam,Brown,student4396@university.com,Female,22,Engineering,93.6,86.2,65.57,95.96,79.75,15.2,97.23,81.62049999999999,B,16.1,No,Yes,None,High,10,6.5
+S5404,Maria,Williams,student4404@university.com,Male,20,CS,73.37,77.69,47.37,93.6,89.89,97.6,97.16,80.553,B,29.7,Yes,No,None,Medium,6,8.3
+S5423,Maria,Williams,student4423@university.com,Male,19,CS,66.35,64.2,75.25,96.53,90.01,45.0,90.7,81.38300000000001,B,11.0,No,No,Bachelor's,Medium,10,6.8
+S5425,Ahmed,Smith,student4425@university.com,Female,24,Mathematics,83.01,76.47,97.78,71.9,83.74,77.5,87.74,85.2715,B,16.7,No,No,High School,Medium,2,7.1
+S5436,Omar,Brown,student4436@university.com,Female,21,Business,83.54,96.35,69.97,68.89,96.36,70.5,97.96,84.8275,B,11.2,Yes,Yes,Master's,High,2,7.7
+S5452,Ali,Smith,student4452@university.com,Female,23,Mathematics,63.82,80.9,90.5,86.4,95.19,39.900000000000006,69.49,80.08099999999999,B,8.6,No,No,Master's,Low,7,8.9
+S5462,Maria,Williams,student4462@university.com,Female,21,Business,53.28,90.92,86.84,79.0,57.96,62.1,83.39,81.116,B,22.4,No,No,Master's,Low,5,6.2
+S5468,Ali,Jones,student4468@university.com,Male,19,Mathematics,61.27,56.3,99.52,66.56,86.78,88.10000000000001,88.59,82.969,B,14.9,Yes,No,Bachelor's,Medium,10,5.1
+S5474,Omar,Williams,student4474@university.com,Male,19,CS,83.53,76.66,74.65,79.74,87.66,94.5,87.76,81.9415,B,22.9,Yes,No,PhD,Low,10,8.9
+S5475,Omar,Jones,student4475@university.com,Female,20,Engineering,72.46,44.87,91.13,97.65,83.06,86.1,86.45,82.70649999999999,B,27.1,No,No,None,Low,1,4.4
+S5485,John,Brown,student4485@university.com,Male,24,Mathematics,89.31,80.73,99.14,99.58,68.0,89.7,68.16,83.5645,B,16.9,No,Yes,None,High,2,8.8
+S5509,Liam,Johnson,student4509@university.com,Male,19,Engineering,65.96,62.2,59.82,95.64,99.22,89.5,97.63,82.317,B,25.9,Yes,No,PhD,Low,3,7.9
+S5516,Maria,Johnson,student4516@university.com,Female,24,Engineering,79.63,79.7,91.92,90.0,67.5,25.7,98.24,85.942,B,20.1,Yes,No,Bachelor's,Low,1,8.3
+S5521,Omar,Smith,student4521@university.com,Female,21,CS,82.99,94.3,99.13,71.41,89.0,82.30000000000001,90.31,89.747,B,6.0,No,No,High School,Medium,9,5.2
+S5524,Sara,Williams,student4524@university.com,Male,20,Business,55.99,94.52,72.13,89.14,94.21,18.8,96.03,84.7515,B,19.3,Yes,No,None,High,7,6.9
+S5527,Emma,Johnson,student4527@university.com,Female,18,Business,53.36,45.82,99.36,62.84,95.79,97.7,83.37,80.614,B,16.8,Yes,Yes,High School,Medium,9,4.5
+S5531,Emma,Williams,student4531@university.com,Female,19,CS,54.94,92.77,56.1,92.87,99.61,85.39999999999999,97.83,85.451,B,25.2,Yes,Yes,None,Low,1,4.1
+S5538,Omar,Williams,student4538@university.com,Male,20,CS,54.01,67.72,93.38,59.97,94.16,99.2,85.59,82.5515,B,13.4,Yes,Yes,Bachelor's,High,1,5.3
+S5540,Maria,Johnson,student4540@university.com,Female,21,CS,77.43,84.7,85.41,67.38,83.48,1.0,92.55,80.32749999999999,B,20.7,No,Yes,High School,Medium,7,4.1
+S5545,John,Jones,student4545@university.com,Male,23,Engineering,82.14,92.39,90.67,52.73,70.72,57.5,94.4,82.7025,B,12.4,No,Yes,High School,Medium,7,8.6
+S5592,Emma,Johnson,student4592@university.com,Female,24,Business,52.78,80.99,80.61,65.64,71.19,83.80000000000001,91.74,80.97800000000001,B,6.8,Yes,No,Master's,High,7,7.2
+S5595,Maria,Brown,student4595@university.com,Male,18,Engineering,58.01,57.57,76.39,99.68,75.78,56.4,97.51,82.33600000000001,B,18.7,Yes,No,PhD,Medium,5,5.3
+S5602,Ali,Brown,student4602@university.com,Female,24,Mathematics,79.9,89.06,96.79,93.83,92.36,53.1,86.49,89.46900000000001,B,8.7,Yes,Yes,None,High,4,7.9
+S5606,John,Johnson,student4606@university.com,Female,18,Business,88.95,63.78,90.13,84.27,98.78,96.1,75.98,82.217,B,16.7,No,No,Bachelor's,Medium,1,5.9
+S5607,Emma,Brown,student4607@university.com,Male,21,Mathematics,75.05,81.42,92.82,84.39,94.91,76.10000000000001,93.57,89.4435,B,7.5,Yes,No,PhD,Medium,3,4.5
+S5610,Ali,Jones,student4610@university.com,Male,20,Mathematics,69.42,98.16,47.63,97.18,85.22,45.8,94.12,80.2565,B,25.0,Yes,Yes,PhD,Low,10,7.3
+S5613,Ali,Smith,student4613@university.com,Female,24,CS,60.4,89.24,81.69,95.98,93.83,70.19999999999999,78.81,84.7415,B,15.8,No,No,High School,High,6,6.7
+S5630,Ahmed,Jones,student4630@university.com,Female,18,Engineering,53.16,45.72,90.0,91.22,78.31,80.60000000000001,90.15,81.947,B,6.1,Yes,No,None,High,6,7.5
+S5654,Liam,Jones,student4654@university.com,Female,21,CS,83.12,75.1,74.47,91.2,86.63,19.2,91.14,80.5275,B,5.9,No,No,Bachelor's,Low,5,4.9
+S5656,John,Johnson,student4656@university.com,Female,24,Engineering,52.92,90.92,99.47,59.84,86.15,0.7000000000000001,83.92,81.30749999999999,B,19.8,Yes,Yes,Master's,Medium,6,7.5
+S5660,Ahmed,Jones,student4660@university.com,Female,24,CS,68.92,95.23,76.52,78.94,63.04,32.0,98.99,82.8565,B,29.1,Yes,Yes,PhD,Low,9,4.8
+S5668,Sara,Brown,student4668@university.com,Male,19,Mathematics,61.2,83.63,92.84,86.16,50.7,86.8,77.42,81.3145,B,6.7,Yes,No,PhD,High,6,6.4
+S5672,Omar,Davis,student4672@university.com,Male,22,Mathematics,68.77,64.1,73.36,94.92,83.47,29.4,93.85,80.16499999999999,B,15.1,No,No,PhD,High,9,5.3
+S5682,Ali,Smith,student4682@university.com,Male,20,Business,94.16,79.79,94.92,53.95,91.04,31.3,96.29,83.34700000000001,B,26.7,Yes,Yes,High School,Low,8,8.2
+S5685,John,Jones,student4685@university.com,Male,24,Business,80.9,78.72,88.51,96.72,82.16,46.1,81.41,83.3875,B,14.8,Yes,No,None,Medium,8,5.3
+S5686,Omar,Johnson,student4686@university.com,Male,22,Mathematics,74.48,48.82,90.04,93.96,71.98,5.699999999999999,98.87,81.071,B,22.9,No,No,Bachelor's,Low,5,6.8
+S5688,Omar,Williams,student4688@university.com,Female,19,Mathematics,97.5,94.55,98.43,61.06,73.84,83.69999999999999,86.39,85.435,B,6.7,Yes,No,High School,High,1,7.3
+S5701,John,Davis,student4701@university.com,Female,18,Mathematics,69.71,93.54,85.1,96.76,64.87,69.9,77.02,82.90799999999999,B,21.0,Yes,Yes,None,Low,10,6.7
+S5703,Ali,Smith,student4703@university.com,Female,19,Mathematics,68.71,71.63,75.18,74.18,97.93,87.8,97.0,83.9495,B,8.6,No,No,High School,Low,8,7.0
+S5708,Maria,Johnson,student4708@university.com,Female,21,Mathematics,50.06,85.51,65.56,97.98,82.33,62.6,95.25,83.8515,B,7.2,Yes,No,None,Medium,9,5.9
+S5711,Ahmed,Smith,student4711@university.com,Female,22,Mathematics,50.49,80.45,97.92,92.99,87.33,83.5,94.79,91.841,A,20.1,Yes,Yes,None,High,7,6.3
+S5713,Ahmed,Jones,student4713@university.com,Male,18,CS,80.34,59.55,67.61,99.64,75.11,90.3,91.42,80.233,B,18.8,No,No,Bachelor's,Low,9,7.5
+S5716,Liam,Jones,student4716@university.com,Female,18,Engineering,71.27,98.25,88.72,83.87,84.02,57.0,93.8,88.89,B,23.9,No,No,Bachelor's,Low,3,6.9
+S5718,Liam,Davis,student4718@university.com,Male,23,Engineering,98.82,98.48,80.21,55.58,63.53,63.6,98.67,82.2955,B,18.1,Yes,Yes,PhD,Low,5,5.1
+S5719,Sara,Jones,student4719@university.com,Female,22,Engineering,62.1,90.74,78.49,89.79,54.57,47.1,85.46,80.15199999999999,B,25.0,No,Yes,None,Low,5,5.6
+S5729,Omar,Brown,student4729@university.com,Male,24,Business,53.12,98.61,51.79,91.9,71.1,98.6,92.9,81.434,B,6.1,No,Yes,Bachelor's,High,7,7.7
+S5757,Maria,Smith,student4757@university.com,Male,23,Engineering,99.53,75.15,97.92,52.03,61.5,73.60000000000001,91.94,80.969,B,10.6,Yes,No,None,High,2,8.4
+S5779,Liam,Johnson,student4779@university.com,Female,24,Mathematics,70.27,86.57,95.07,73.62,73.91,30.8,89.89,83.69399999999999,B,13.9,Yes,Yes,PhD,High,3,8.8
+S5795,Sara,Davis,student4795@university.com,Female,20,Engineering,67.15,94.02,70.96,94.65,58.66,37.9,93.15,81.7465,B,22.2,Yes,Yes,Master's,Low,7,8.5
+S5796,Maria,Brown,student4796@university.com,Female,24,Mathematics,53.55,68.39,80.16,84.6,92.86,2.9,93.28,80.4035,B,25.2,Yes,Yes,None,Medium,3,8.3
+S5813,Liam,Brown,student4813@university.com,Female,21,CS,94.72,99.77,81.72,60.87,77.68,64.5,83.85,80.67399999999999,B,14.3,Yes,No,None,High,9,4.6
+S5818,Ali,Smith,student4818@university.com,Female,22,Mathematics,74.93,61.76,96.77,53.53,91.24,80.3,95.47,83.26599999999999,B,26.3,No,No,None,Low,10,4.3
+S5822,Ahmed,Jones,student4822@university.com,Female,21,Mathematics,73.17,74.4,91.44,80.07,88.12,10.2,98.07,84.7735,B,29.0,No,Yes,Bachelor's,High,5,4.0
+S5834,John,Smith,student4834@university.com,Male,21,Business,84.08,64.17,76.13,99.71,68.41,86.6,98.24,84.2575,B,26.4,Yes,No,High School,Low,3,4.6
+S5842,Sara,Williams,student4842@university.com,Male,20,Mathematics,87.48,98.0,90.12,90.38,81.01,65.19999999999999,79.72,86.06400000000001,B,7.2,No,Yes,Master's,High,3,7.6
+S5853,Ahmed,Johnson,student4853@university.com,Female,19,Mathematics,72.97,64.11,89.23,81.41,81.31,79.6,96.65,85.2415,B,25.4,Yes,No,Master's,Medium,10,5.7
+S5864,Ali,Johnson,student4864@university.com,Male,24,CS,87.41,93.8,78.66,76.02,59.58,57.5,94.43,82.3,B,28.8,No,No,Master's,Low,5,7.9
+S5874,Liam,Brown,student4874@university.com,Male,22,CS,84.96,52.44,91.91,80.09,99.23,17.9,96.38,82.589,B,28.3,No,No,Master's,Medium,1,6.8
+S5875,Emma,Johnson,student4875@university.com,Male,21,Engineering,63.96,60.88,88.45,97.6,83.95,87.89999999999999,84.44,84.0065,B,11.7,No,Yes,None,Low,5,4.4
+S5876,Maria,Smith,student4876@university.com,Female,20,CS,66.7,72.46,79.34,98.91,87.19,80.3,73.67,80.3755,B,7.6,Yes,Yes,High School,Medium,8,8.6
+S5881,Ahmed,Johnson,student4881@university.com,Male,24,Engineering,81.64,69.73,97.7,72.25,84.32,89.1,83.38,83.623,B,13.8,Yes,No,Master's,Medium,2,5.3
+S5883,Ahmed,Smith,student4883@university.com,Male,20,Mathematics,58.56,77.5,85.73,92.53,65.26,3.3000000000000003,95.56,82.296,B,16.3,Yes,Yes,High School,Medium,3,7.4
+S5895,Sara,Davis,student4895@university.com,Female,20,CS,61.0,88.65,87.82,62.77,73.94,46.1,96.79,83.404,B,7.9,No,Yes,PhD,High,2,6.6
+S5904,Omar,Johnson,student4904@university.com,Male,24,Engineering,98.78,67.22,93.95,94.29,90.29,18.6,88.85,84.328,B,27.3,No,No,Master's,Low,2,8.2
+S5912,John,Brown,student4912@university.com,Male,23,Business,81.37,98.81,84.99,75.36,73.7,98.0,94.32,87.93900000000001,B,22.2,Yes,No,Bachelor's,Medium,8,8.0
+S5922,Maria,Davis,student4922@university.com,Female,24,Business,62.32,85.59,90.41,84.91,84.79,46.1,89.34,85.7635,B,10.1,Yes,Yes,Master's,High,9,5.4
+S5929,John,Williams,student4929@university.com,Male,24,Mathematics,88.84,75.28,81.74,85.08,97.99,98.2,99.59,89.07499999999999,B,22.1,No,Yes,Bachelor's,High,8,4.5
+S5930,Ahmed,Davis,student4930@university.com,Male,23,Engineering,89.35,70.84,95.09,84.57,88.45,47.6,93.98,86.503,B,22.4,Yes,No,Bachelor's,Low,3,4.1
+S5935,Ahmed,Johnson,student4935@university.com,Female,19,CS,98.06,71.68,77.33,97.22,64.68,33.5,99.49,82.6575,B,5.4,Yes,Yes,None,High,9,7.5
+S5938,Maria,Davis,student4938@university.com,Female,18,Engineering,70.07,85.2,90.98,87.51,90.07,67.6,82.38,85.7525,B,8.7,Yes,No,Bachelor's,Low,1,4.8
+S5939,Emma,Smith,student4939@university.com,Male,19,Engineering,76.42,98.33,87.92,95.32,71.66,84.39999999999999,59.58,80.2875,B,7.5,No,No,PhD,Medium,5,6.2
+S5948,Ahmed,Jones,student4948@university.com,Female,23,Business,72.77,81.68,85.8,94.88,78.41,20.7,85.16,82.35799999999999,B,21.3,Yes,Yes,High School,Low,9,7.8
+S5954,John,Davis,student4954@university.com,Female,19,CS,84.19,92.37,97.39,51.25,88.95,25.8,81.23,80.4445,B,12.3,Yes,Yes,Bachelor's,Medium,6,8.5
+S5959,Liam,Johnson,student4959@university.com,Male,22,Engineering,54.58,59.89,78.6,88.61,70.61,70.6,99.37,82.327,B,17.0,Yes,No,Master's,Low,9,5.5
+S5973,Maria,Davis,student4973@university.com,Female,21,Business,66.54,84.25,99.58,66.77,82.81,36.9,75.92,80.45,B,22.6,No,No,None,Medium,4,6.2
+S5974,Liam,Williams,student4974@university.com,Female,23,Engineering,62.97,93.5,97.85,88.55,81.98,95.5,93.03,92.65199999999999,A,20.4,No,Yes,Master's,Low,3,5.6
+S5983,Emma,Brown,student4983@university.com,Female,22,Mathematics,90.83,98.47,90.03,94.74,96.04,38.6,90.48,90.167,A,21.7,Yes,No,Master's,Medium,8,7.0
+S5984,Liam,Johnson,student4984@university.com,Female,20,Mathematics,98.35,45.14,86.63,91.62,95.86,85.0,91.45,83.4425,B,8.4,Yes,Yes,None,Medium,9,4.5
+S5992,Sara,Johnson,student4992@university.com,Male,18,Engineering,76.77,87.0,82.34,89.11,75.65,8.9,96.77,84.0425,B,15.7,No,Yes,Bachelor's,High,7,6.4
